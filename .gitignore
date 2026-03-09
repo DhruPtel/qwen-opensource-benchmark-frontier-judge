@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Environment
+.env
+.venv/
+env/
+venv/
+
+# API keys — never commit these
+**/ANTHROPIC_API_KEY*
+**/api_key*
+
+# HuggingFace cache
+.cache/
+
+# Intermediate results (regeneratable)
+benchmark_results/
+gdpval_results/
+gdpval_filtered.json
+*.tagged.json
+*.star_map.json
+*.grades.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo

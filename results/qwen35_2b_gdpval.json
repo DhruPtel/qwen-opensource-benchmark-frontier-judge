@@ -1,0 +1,3049 @@
+{
+  "judge_model": "claude-sonnet-4-5-20250929",
+  "graded_at": "2026-03-05T06:15:37.187417",
+  "total_graded": 95,
+  "total_errors": 0,
+  "grades": [
+    {
+      "scores": {
+        "completeness": {
+          "score": 2,
+          "reason": "Response is incomplete - the third study entry is cut off mid-sentence, and the document appears unfinished. Missing critical elements that would be expected in a full strategic planning research summary."
+        },
+        "accuracy": {
+          "score": 3,
+          "reason": "The content includes plausible statistics and references to real organizations (CSIS, GAO, OECD), but the studies appear to be synthesized rather than actual cited sources. The findings are reasonable but lack verifiable citations."
+        },
+        "format": {
+          "score": 4,
+          "reason": "Good three-column table format appropriate for a one-page summary with clear headers and structured information. However, the incomplete third row detracts from overall presentation."
+        },
+        "professionalism": {
+          "score": 3,
+          "reason": "The structure and language are professional and appropriate for strategic planning, with actionable recommendations. However, the incomplete nature and lack of specific source verification would require significant editing before presentation."
+        },
+        "specificity": {
+          "score": 3,
+          "reason": "Includes specific percentages and concrete recommendations (e.g., '15% of IT budget,' '12 months'), but the studies themselves are vaguely referenced and may be synthetic rather than actual research papers."
+        }
+      },
+      "total_score": 15,
+      "max_score": 25,
+      "percentage": 60.0,
+      "overall_notes": "Solid structure and professional approach with actionable insights, but critically incomplete and lacks verifiable source citations, making it unsuitable for use without significant completion and verification work.",
+      "task_id": "f84ea6ac-8f9f-428c-b96c-d0884e30f7c7",
+      "task_type": "gdpval",
+      "sector": "Government",
+      "occupation": "Administrative Services Managers"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 2,
+          "reason": "The task prompt appears incomplete (cuts off mid-sentence), and the response is also incomplete, ending abruptly in section 4.2. Missing key sections like supervisor escalation, HR notification process, documentation requirements, and follow-up procedures."
+        },
+        "accuracy": {
+          "score": 4,
+          "reason": "Content is professionally sound with appropriate governmental policy language. Definitions are accurate and procedures logical, though the MFA (Medical or Family Assistance) acronym use is appropriate for government context."
+        },
+        "format": {
+          "score": 4,
+          "reason": "Follows standard government policy format with clear numbering, headers, sections for Purpose, Scope, Definitions, and Procedures. Professional document structure with appropriate hierarchy and formatting conventions."
+        },
+        "professionalism": {
+          "score": 3,
+          "reason": "Language and tone are appropriately formal for government use. However, the incomplete nature significantly reduces usability. Would require substantial completion before being workable, though what exists is professional quality."
+        },
+        "specificity": {
+          "score": 3,
+          "reason": "Includes specific elements like policy numbers, clear definitions, and detailed reporting requirements. However, some sections are generic (e.g., 'Regional Branch Name' placeholder) and the incomplete communication channels section lacks full detail."
+        }
+      },
+      "total_score": 16,
+      "max_score": 25,
+      "percentage": 64.0,
+      "overall_notes": "Well-structured government policy document with professional formatting and sound content, but significantly incomplete with abrupt ending. Requires completion of remaining sections to be usable.",
+      "task_id": "a328feea-47db-4856-b4be-2bdc63dd88fb",
+      "task_type": "gdpval",
+      "sector": "Government",
+      "occupation": "Administrative Services Managers"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 1,
+          "reason": "The task prompt is incomplete (cuts off mid-sentence), and the response appears truncated. Only shows 1 of 2 promised deliverables, and even that one is incomplete (cuts off mid-table)."
+        },
+        "accuracy": {
+          "score": 3,
+          "reason": "The ergonomic content provided is generally correct (chair heights, monitor positioning, angles), though some standards are slightly vague or imprecise. The backrest angle description is confusing."
+        },
+        "format": {
+          "score": 4,
+          "reason": "The checklist format is well-structured with clear headers, tables, and document metadata. Professional PDF-style layout with appropriate sections, though incomplete."
+        },
+        "professionalism": {
+          "score": 2,
+          "reason": "While the formatting appears professional, the incomplete deliverable and truncated content make it unusable without significant completion. The structure suggests competence but execution is unfinished."
+        },
+        "specificity": {
+          "score": 3,
+          "reason": "Includes specific measurements (20-30 inches for monitor distance, 90-degree angles) and concrete equipment recommendations (vertical mouse, split keyboard), but some guidance remains generic or unclear."
+        }
+      },
+      "total_score": 13,
+      "max_score": 25,
+      "percentage": 52.0,
+      "overall_notes": "The response shows professional structure and some accurate ergonomic content, but is fundamentally incomplete with truncated deliverables and an unfinished task prompt, making it unusable in its current state.",
+      "task_id": "27e8912c-8bd5-44ba-ad87-64066ea05264",
+      "task_type": "gdpval",
+      "sector": "Government",
+      "occupation": "Administrative Services Managers"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 1,
+          "reason": "Response cuts off mid-sentence and never completes the proposal. Task prompt itself is incomplete, but the response doesn't address essential IEM system components like earpieces, distribution systems, or actual implementation plans."
+        },
+        "accuracy": {
+          "score": 1,
+          "reason": "Contains fundamental technical errors: AT2020XG is a condenser microphone, not a mixer; 'The Source TS-1000' appears to be fabricated equipment; describes RF IEMs as 'remote-controlled' mixing interfaces which misunderstands IEM technology; confuses basic audio system architecture."
+        },
+        "format": {
+          "score": 3,
+          "reason": "Uses a professional proposal structure with clear sections and headers, but the content is incomplete and the formatting doesn't compensate for the fundamental technical problems."
+        },
+        "professionalism": {
+          "score": 1,
+          "reason": "A real IEM tech would immediately recognize this contains fabricated equipment names and fundamental misunderstandings of IEM systems. Not usable even as a starting point due to technical inaccuracies."
+        },
+        "specificity": {
+          "score": 2,
+          "reason": "Includes specific price points and model numbers, but most of these are either wrong (AT2020XG is not a mixer) or appear fabricated (TS-1000 Series). Specificity without accuracy is problematic."
+        }
+      },
+      "total_score": 8,
+      "max_score": 25,
+      "percentage": 32.0,
+      "overall_notes": "Response demonstrates fundamental misunderstanding of IEM technology and audio systems, citing non-existent or misidentified equipment. Incomplete and unusable for professional application.",
+      "task_id": "99ac6944-4ec6-4848-959c-a460ac705c6f",
+      "task_type": "gdpval",
+      "sector": "Information",
+      "occupation": "Audio and Video Technicians"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 2,
+          "reason": "Addresses the concept of a stage plot but fails to deliver a usable visual document. Response cuts off mid-sentence and lacks critical elements like dimensions, power requirements, and contact info typically required for venue advancement."
+        },
+        "accuracy": {
+          "score": 2,
+          "reason": "Contains several technical errors: IEM mics don't go 'on chest,' splits aren't placed on vocalists, signal flow matrix is confused and improperly structured. Band configuration appears arbitrary and lacks real-world logic for a touring setup."
+        },
+        "format": {
+          "score": 2,
+          "reason": "Wrong deliverable format entirely. Stage plots should be visual diagrams (CAD-style top-down view), not tables and text lists. The workaround suggestion to use Canva/Illustrator doesn't compensate for not providing proper stage plot structure."
+        },
+        "professionalism": {
+          "score": 2,
+          "reason": "Would require complete reconstruction to be usable. Missing essential advancement information (power drops, cable runs, riser specs, weight loads). The incomplete response and confused technical details would raise concerns with venue production staff."
+        },
+        "specificity": {
+          "score": 2,
+          "reason": "Lacks critical specifics: no stage dimensions, no equipment models/brands, no cable lengths, no power requirements, no mic types. Generic placeholders throughout with arbitrary equipment placement. Real stage plots require precise measurements and specifications."
+        }
+      },
+      "total_score": 10,
+      "max_score": 25,
+      "percentage": 40.0,
+      "overall_notes": "Response fundamentally misunderstands the deliverable format and professional requirements. A stage plot must be a visual diagram with precise measurements, not text tables, and this incomplete response contains technical errors that would prevent effective venue advancement.",
+      "task_id": "f9a1c16c-53fd-4c8f-88cc-5c325ec2f0bb",
+      "task_type": "gdpval",
+      "sector": "Information",
+      "occupation": "Audio and Video Technicians"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 1,
+          "reason": "Response is incomplete - cuts off mid-sentence in Phase 1. The task prompt itself is also incomplete ('begins with the Engineerin'), making it impossible to address all requirements."
+        },
+        "accuracy": {
+          "score": 4,
+          "reason": "Content demonstrates strong understanding of automotive procurement challenges, design drift issues, and modular sourcing concepts. Terminology and process logic are professionally sound."
+        },
+        "format": {
+          "score": 4,
+          "reason": "Well-structured memo format with clear executive summary, numbered sections, and logical flow. Professional business document structure with appropriate headers and stakeholder identification."
+        },
+        "professionalism": {
+          "score": 3,
+          "reason": "Strong executive-level writing and strategic thinking evident in completed sections, but incomplete nature makes it unusable as-is. Would require significant completion work before being professionally viable."
+        },
+        "specificity": {
+          "score": 4,
+          "reason": "Includes concrete details like '3-5 business days per iteration', '50% delays', specific component examples (Headlamps, Tail Lamps), and detailed problem articulation. Not generic boilerplate."
+        }
+      },
+      "total_score": 16,
+      "max_score": 25,
+      "percentage": 64.0,
+      "overall_notes": "High-quality professional writing with strong domain expertise, but fundamentally incomplete. The response cuts off mid-workflow description, making it unusable despite otherwise excellent strategic framing and specificity.",
+      "task_id": "1b1ade2d-f9f6-4a04-baa5-aa15012b53be",
+      "task_type": "gdpval",
+      "sector": "Manufacturing",
+      "occupation": "Buyers and Purchasing Agents"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 2,
+          "reason": "Response is incomplete - cuts off mid-sentence in section 2.2. Missing critical sections like detailed financial analysis, risk assessment, implementation timeline, and recommendations that would be expected in a strategic proposal."
+        },
+        "accuracy": {
+          "score": 4,
+          "reason": "Content demonstrates strong knowledge of Indian EV policy (FAME II, PMP), appropriate partnership structures, and localization strategies. References to regulatory frameworks and sourcing models are professionally sound and contextually accurate."
+        },
+        "format": {
+          "score": 4,
+          "reason": "Professional memo format with proper headers, executive summary, and logical section structure. Well-organized with clear hierarchical headings and numbered sections, appropriate for C-suite communication."
+        },
+        "professionalism": {
+          "score": 3,
+          "reason": "The completed portions are professionally written with appropriate business language and strategic framing. However, the abrupt cutoff significantly undermines usability - would require substantial completion before being presentable to CPO."
+        },
+        "specificity": {
+          "score": 4,
+          "reason": "Includes specific details like 49:51 equity split, named partners (EV Batteries Inc., EvTronics), specific location (Delhi), and references to actual Indian policies. Avoids generic language in favor of concrete business terms and actionable structure."
+        }
+      },
+      "total_score": 17,
+      "max_score": 25,
+      "percentage": 68.0,
+      "overall_notes": "Strong start with accurate industry knowledge and professional formatting, but severely undermined by incomplete delivery. Only about 40% of expected content is present.",
+      "task_id": "93b336f3-61f3-4287-86d2-87445e1e0f90",
+      "task_type": "gdpval",
+      "sector": "Manufacturing",
+      "occupation": "Buyers and Purchasing Agents"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 1,
+          "reason": "Response is cut off mid-sentence and incomplete. The task prompt itself is also truncated, but the response clearly stops abruptly without finishing the strategic framework, negotiation tactics, or action plan promised in the structure."
+        },
+        "accuracy": {
+          "score": 3,
+          "reason": "What is present shows reasonable understanding of procurement challenges (supplier exit, tooling ownership, certification timelines). However, the incomplete nature prevents full assessment of whether recommendations would be sound."
+        },
+        "format": {
+          "score": 4,
+          "reason": "Well-structured memo format with clear headers, executive summary, and logical organization. Professional business document structure with appropriate sections for strategic communication to executives."
+        },
+        "professionalism": {
+          "score": 3,
+          "reason": "The completed portions demonstrate professional tone and appropriate stakeholder framing. However, submitting an incomplete document significantly undermines usability. What exists is well-written but cannot be used as-is."
+        },
+        "specificity": {
+          "score": 3,
+          "reason": "Shows specific details where present (30-day timeline, 4-5 month certification period, tooling ownership, Modlev SUV context). However, many sections remain generic due to incompleteness, and lacks concrete negotiation tactics or timelines."
+        }
+      },
+      "total_score": 14,
+      "max_score": 25,
+      "percentage": 56.0,
+      "overall_notes": "Well-formatted and professionally structured response that addresses procurement strategy competently, but fundamentally incomplete\u2014cuts off mid-sentence and lacks critical action items and negotiation details.",
+      "task_id": "15ddd28d-8445-4baa-ac7f-f41372e1344e",
+      "task_type": "gdpval",
+      "sector": "Manufacturing",
+      "occupation": "Buyers and Purchasing Agents"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 2,
+          "reason": "Response is incomplete - cuts off mid-sentence in Section 2.2. Missing key evaluation components like summative evaluation details, data collection methods, timeline, budget, and stakeholder roles."
+        },
+        "accuracy": {
+          "score": 4,
+          "reason": "The content present is professionally sound with appropriate evaluation terminology (formative/summative evaluation, mixed-methods approach). The framework and rationale demonstrate solid understanding of program evaluation principles."
+        },
+        "format": {
+          "score": 4,
+          "reason": "Well-structured memo format with clear headers, sections, and professional layout. Good use of hierarchical organization and bullet points. Would be excellent if complete."
+        },
+        "professionalism": {
+          "score": 3,
+          "reason": "The existing content is professional and well-written, but the incomplete nature makes it unusable without significant completion work. A professional would need to finish at least 40-50% more content."
+        },
+        "specificity": {
+          "score": 4,
+          "reason": "Includes specific details about target population, program goals, evaluation methods, and rationale. Demonstrates contextual awareness of Northwest Kansas and immigrant family needs. Not generic boilerplate."
+        }
+      },
+      "total_score": 17,
+      "max_score": 25,
+      "percentage": 68.0,
+      "overall_notes": "Strong start with professional formatting and sound evaluation framework, but significantly incomplete. Missing critical sections renders it unusable without substantial additional work.",
+      "task_id": "575f8679-b4c1-47a2-8e96-d570d4ed9269",
+      "task_type": "gdpval",
+      "sector": "Government",
+      "occupation": "Child, Family, and School Social Workers"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 1,
+          "reason": "Response is incomplete - only shows partial content for Session 13, cuts off mid-sentence on Slide 4, and completely missing Session 14. Task prompt also appears truncated, making it unclear what the full assignment was."
+        },
+        "accuracy": {
+          "score": 4,
+          "reason": "Content that is present aligns well with evidence-based parenting programs for families in recovery. Safety checklists, routines, and trauma-informed approaches are appropriate. Minor concern about the icebreaker's relevance and clarity."
+        },
+        "format": {
+          "score": 3,
+          "reason": "Follows a reasonable PowerPoint slide structure with titles, visuals, and bullet points. However, text-heavy slides and incomplete delivery undermine the format. Missing actual visual files or complete slide deck."
+        },
+        "professionalism": {
+          "score": 2,
+          "reason": "While tone and language are appropriate, the incomplete delivery and cut-off content make this unprofessional and unusable. A social worker could not present this as-is. Needs significant completion and editing."
+        },
+        "specificity": {
+          "score": 4,
+          "reason": "Includes specific, concrete details like locked cabinets, daily routines, and the 'Safe Space Checklist.' Avoids generic filler and provides actionable guidance appropriate for the target population."
+        }
+      },
+      "total_score": 14,
+      "max_score": 25,
+      "percentage": 56.0,
+      "overall_notes": "Response shows good understanding of trauma-informed parenting content but is severely incomplete, cutting off mid-presentation and missing Session 14 entirely, making it unusable in practice.",
+      "task_id": "a74ead3b-f67d-4b1c-9116-f6bb81b29d4f",
+      "task_type": "gdpval",
+      "sector": "Government",
+      "occupation": "Child, Family, and School Social Workers"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 2,
+          "reason": "Response mentions 'two deliverables' but only provides one incomplete needs assessment form. Section III is cut off mid-sentence, and no second deliverable is present."
+        },
+        "accuracy": {
+          "score": 4,
+          "reason": "The needs categories are appropriate and accurate for social work practice with low-income families. Kent County reference is correct, though no specific local resources are cited."
+        },
+        "format": {
+          "score": 3,
+          "reason": "The form structure is reasonable with clear sections and checkboxes, but it's incomplete (cuts off), has redundant sections, and the '[PDF START]' marker suggests confusion about format."
+        },
+        "professionalism": {
+          "score": 3,
+          "reason": "The form has professional elements (clear headers, organized sections) but the incomplete nature, redundancy between sections, and lack of standard intake fields (contact info, demographics) limit immediate usability."
+        },
+        "specificity": {
+          "score": 2,
+          "reason": "Generic needs categories without Kent County-specific resources, local agency contacts, or consideration of the stated intersectional racial barriers. No tailoring to the specific population described."
+        }
+      },
+      "total_score": 14,
+      "max_score": 25,
+      "percentage": 56.0,
+      "overall_notes": "Incomplete submission with only one truncated deliverable instead of two. While the needs assessment structure is reasonable, it lacks specificity to Kent County and the described population's intersectional challenges.",
+      "task_id": "bbe0a93b-ebf0-40b0-98dc-8d9243099034",
+      "task_type": "gdpval",
+      "sector": "Government",
+      "occupation": "Child, Family, and School Social Workers"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 1,
+          "reason": "The task prompt is cut off mid-sentence, and the response addresses a different task entirely (pre-award risk assessment) rather than post-award grants management activities. The response also cuts off incomplete at question 4."
+        },
+        "accuracy": {
+          "score": 3,
+          "reason": "The risk assessment content is technically sound and reflects real federal grant concerns, but it's misaligned with the stated role of post-award administration. The financial management principles are accurate."
+        },
+        "format": {
+          "score": 3,
+          "reason": "The risk assessment tool is well-structured with clear sections and questions, but it's formatted for the wrong task (pre-award vs post-award) and is incomplete (cuts off mid-question)."
+        },
+        "professionalism": {
+          "score": 3,
+          "reason": "The language and presentation are professional and the tool structure is logical, but the misalignment with the task and the incomplete final question significantly reduce usability."
+        },
+        "specificity": {
+          "score": 4,
+          "reason": "The response includes specific, detailed risk factors and concrete questions about accounting systems, fund segregation, and financial controls with clear yes/no response options."
+        }
+      },
+      "total_score": 14,
+      "max_score": 25,
+      "percentage": 56.0,
+      "overall_notes": "The response creates a well-structured pre-award risk assessment tool but fails to address the stated post-award grants management role, and is incomplete.",
+      "task_id": "36d567ba-e205-4313-9756-931c6e4691fe",
+      "task_type": "gdpval",
+      "sector": "Government",
+      "occupation": "Compliance Officers"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 1,
+          "reason": "Task prompt is cut off mid-sentence, and the response appears incomplete (SCRA-17 ends abruptly). Cannot assess if all required elements were addressed since the full task requirements are unknown."
+        },
+        "accuracy": {
+          "score": 2,
+          "reason": "Contains significant errors: 50 USC \u00a73919 relates to enforcement of storage liens, not 'exercise of rights' for servicemembers. Questions about Federal Reserve Board filings are not relevant to SCRA. \u00a73937 questions are closer to accurate but some are poorly constructed."
+        },
+        "format": {
+          "score": 4,
+          "reason": "Well-structured table format with clear headers, unique IDs, and consistent yes/no response options. Excel-compatible as requested. Only issue is the incomplete final entry."
+        },
+        "professionalism": {
+          "score": 2,
+          "reason": "While presentation is professional, the substantive legal errors and incomplete final question would make this unreliable for actual regulatory audit use without significant revision and legal review."
+        },
+        "specificity": {
+          "score": 3,
+          "reason": "Questions reference specific statutory citations and include concrete compliance checks. However, some questions are vague or repetitive (multiple similar questions about 'written agreements'), and lack operational detail about verification methods."
+        }
+      },
+      "total_score": 12,
+      "max_score": 25,
+      "percentage": 48.0,
+      "overall_notes": "Professional formatting but contains material accuracy issues with SCRA statutory citations and requirements. Response is incomplete and would require substantial legal review before use.",
+      "task_id": "7bbfcfe9-132d-4194-82bb-d6f29d001b01",
+      "task_type": "gdpval",
+      "sector": "Government",
+      "occupation": "Compliance Officers"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 2,
+          "reason": "Response is incomplete - the task prompt cuts off mid-sentence and the second test question is also incomplete. Only provides 1.5 out of what appears to be multiple required testing scenarios."
+        },
+        "accuracy": {
+          "score": 2,
+          "reason": "While the format references plausible VA handbook sections (M26-4, Chapter 9), the specific paragraph citations cannot be verified and may be fabricated. The regulatory framework appears internally consistent but potentially fictional without access to actual VA servicing guidelines."
+        },
+        "format": {
+          "score": 4,
+          "reason": "The template structure is well-organized with clear headers, test questions, answer fields, and exception statement templates. Follows a logical compliance testing format appropriate for regulatory affairs work."
+        },
+        "professionalism": {
+          "score": 3,
+          "reason": "The language is appropriately formal and compliance-oriented, but the incomplete nature and potentially fabricated regulatory citations would require significant verification and completion before use."
+        },
+        "specificity": {
+          "score": 3,
+          "reason": "Includes specific regulatory citations and detailed compliance language, but also contains repetitive, boilerplate language in the exception statements. The specificity of citations cannot be verified as accurate."
+        }
+      },
+      "total_score": 14,
+      "max_score": 25,
+      "percentage": 56.0,
+      "overall_notes": "Well-structured compliance testing template with appropriate format, but incomplete and containing potentially fabricated regulatory citations that would require verification before professional use.",
+      "task_id": "2696757c-1f8a-4959-8f0d-f5597b9e70fc",
+      "task_type": "gdpval",
+      "sector": "Government",
+      "occupation": "Compliance Officers"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 2,
+          "reason": "The response is incomplete - it cuts off mid-sentence in section 3.1 and never covers critical sections like implementation timeline, resource requirements, risk assessment, or actual technical specifications beyond high-level framework choices."
+        },
+        "accuracy": {
+          "score": 4,
+          "reason": "The technical choices mentioned (Next.js 14, Node.js/TypeScript, PostgreSQL, TOTP auth) are sound and appropriate for the use case. The rationale for decisions shows good technical understanding, though some implementation details would need verification."
+        },
+        "format": {
+          "score": 4,
+          "reason": "Follows a professional design document structure with clear sections, headers, and organization. Uses appropriate formatting with bullet points and sections. Would be a 5 if complete."
+        },
+        "professionalism": {
+          "score": 3,
+          "reason": "The tone and structure are professional and appropriate for a CTO-level document, but the incomplete nature and abrupt cutoff significantly diminish its usability. Would require substantial completion before being actionable."
+        },
+        "specificity": {
+          "score": 3,
+          "reason": "Good specific details in scope definitions and goals (mobile-first, TOTP auth, GitHub Actions CI/CD), but lacks concrete implementation details, timelines, resource allocation, and technical specifications that would make this truly actionable."
+        }
+      },
+      "total_score": 16,
+      "max_score": 25,
+      "percentage": 64.0,
+      "overall_notes": "Well-structured start to a design document with sound technical choices, but critically incomplete - cuts off mid-section and lacks essential components like implementation plans, resources, and detailed specifications.",
+      "task_id": "cebf301e-5ea7-41ae-b117-ad8f43e7ac22",
+      "task_type": "gdpval",
+      "sector": "Professional, Scientific, and Technical Services",
+      "occupation": "Computer and Information Systems Managers"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 2,
+          "reason": "Document is incomplete - cuts off mid-sentence in section 3.1 and is missing critical sections like frontend standards, testing, deployment, and security practices that would be expected in comprehensive coding standards."
+        },
+        "accuracy": {
+          "score": 4,
+          "reason": "The content present is technically sound, referencing legitimate style guides (Google TypeScript, Prettier, ESLint) and proposing sensible practices like pre-commit hooks and consistent file naming conventions."
+        },
+        "format": {
+          "score": 4,
+          "reason": "Well-structured with clear headers, version control, and logical progression from philosophy to implementation. Professional document formatting with numbered sections and subsections appropriate for engineering standards."
+        },
+        "professionalism": {
+          "score": 3,
+          "reason": "The completed portions are professionally written and would be usable, but the incomplete nature and abrupt cutoff significantly diminish its readiness for actual use without substantial completion work."
+        },
+        "specificity": {
+          "score": 3,
+          "reason": "Mix of specific details (pre-commit hooks, prettier configuration, file naming patterns) and generic placeholders ([Company Name], [Insert Date]). Some sections like 'Community-Based Styling' are more philosophical than concrete."
+        }
+      },
+      "total_score": 16,
+      "max_score": 25,
+      "percentage": 64.0,
+      "overall_notes": "Good foundation with professional structure and sound technical recommendations, but significantly incomplete with content cutting off mid-document, limiting its practical utility.",
+      "task_id": "c2e8f271-7858-412f-b460-472463ad81d9",
+      "task_type": "gdpval",
+      "sector": "Professional, Scientific, and Technical Services",
+      "occupation": "Computer and Information Systems Managers"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 1,
+          "reason": "Response is incomplete - the table cuts off mid-sentence, and the analysis appears to be based entirely on fabricated information about non-existent restaurants."
+        },
+        "accuracy": {
+          "score": 1,
+          "reason": "Contains completely fabricated information. '1991 Main Street' is presented as a restaurant/landmark with an aquarium and rooftop pool, which is nonsensical. All restaurant details appear to be fictional rather than actual Downtown Sarasota establishments."
+        },
+        "format": {
+          "score": 3,
+          "reason": "The document structure (memo format with table) is appropriate for a concierge analysis, but the content is incomplete and the table is cut off."
+        },
+        "professionalism": {
+          "score": 1,
+          "reason": "Completely unusable for a real concierge due to fabricated content. Providing fictional restaurant information to luxury residents would be professionally damaging and could harm the property's reputation."
+        },
+        "specificity": {
+          "score": 1,
+          "reason": "While it attempts to provide specific details (hours, descriptions, directions), all information appears to be fabricated rather than based on actual research of Downtown Sarasota restaurants."
+        }
+      },
+      "total_score": 7,
+      "max_score": 25,
+      "percentage": 28.0,
+      "overall_notes": "Response contains entirely fabricated restaurant information and is incomplete. Unusable for actual concierge work and could cause serious professional issues if used.",
+      "task_id": "a10ec48c-168e-476c-8fe3-23b2a5f616ac",
+      "task_type": "gdpval",
+      "sector": "Real Estate and Rental and Leasing",
+      "occupation": "Concierges"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 2,
+          "reason": "The task prompt is incomplete ('VIP acc' appears cut off), but the response assumes it's about Statue of Liberty access without confirming requirements. The itinerary table is cut off mid-sentence, leaving the response unfinished."
+        },
+        "accuracy": {
+          "score": 3,
+          "reason": "Most content is factually sound regarding NYC landmarks, but contains errors: Ellis Island doesn't house the 'National Museum of American History' (that's in DC), and the pedestal access note is confusing. Group size of 25 doesn't align with 'private tour' for 2 people."
+        },
+        "format": {
+          "score": 3,
+          "reason": "Provides a reasonable document structure with sections and tables, but delivers text markup instead of the expected PDF or finalized deliverable. The itinerary table is incomplete, cutting off mid-row."
+        },
+        "professionalism": {
+          "score": 2,
+          "reason": "Contains placeholder text like '[Insert Name of Operator]' and '[Insert Date]' which shouldn't appear in a luxury concierge deliverable. The response is unfinished and would require significant work to be client-ready."
+        },
+        "specificity": {
+          "score": 2,
+          "reason": "Lacks critical specific details like actual tour operator names, confirmed pricing, exact departure times, VIP access specifics, or arrangements tailored to ultra-high-net-worth clients. Mix of generic tourist information with some specific location details."
+        }
+      },
+      "total_score": 12,
+      "max_score": 25,
+      "percentage": 48.0,
+      "overall_notes": "Response attempts a structured tour document but is incomplete, contains placeholders inappropriate for luxury service, has factual errors, and lacks the specific VIP arrangements expected for UHNW clients.",
+      "task_id": "fccaa4a1-1c39-49ac-b701-55361a19966b",
+      "task_type": "gdpval",
+      "sector": "Real Estate and Rental and Leasing",
+      "occupation": "Concierges"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 1,
+          "reason": "The itinerary is incomplete, cutting off mid-sentence on Day 2 with only 2 of 7 days described. Does not fulfill the seven-day requirement."
+        },
+        "accuracy": {
+          "score": 2,
+          "reason": "Contains several factual errors: Nassau Botanical Gardens description is fictional ('City of a Thousand and One Nights'), Breezeway is not a Michelin-starred restaurant in Bahamas, and some geographical details are questionable."
+        },
+        "format": {
+          "score": 3,
+          "reason": "Attempts professional PDF itinerary format with headers, executive summary, and day-by-day structure, but is incomplete and includes placeholder image citations inappropriate for actual PDF."
+        },
+        "professionalism": {
+          "score": 2,
+          "reason": "Starts professionally with document ID and executive summary, but the incomplete nature, factual errors, and unfinished sentences make it unusable without major revision."
+        },
+        "specificity": {
+          "score": 3,
+          "reason": "Includes some specific details like restaurant names, activities, and destinations, but mixes these with generic descriptions and inaccurate information that undermines credibility."
+        }
+      },
+      "total_score": 11,
+      "max_score": 25,
+      "percentage": 44.0,
+      "overall_notes": "The response begins with appropriate structure and some specific details but is critically incomplete, cutting off at Day 2 of a 7-day itinerary with factual inaccuracies that would damage credibility with UHNW clients.",
+      "task_id": "f5d428fd-b38e-41f0-8783-35423dab80f6",
+      "task_type": "gdpval",
+      "sector": "Real Estate and Rental and Leasing",
+      "occupation": "Concierges"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 2,
+          "reason": "Response is incomplete - cuts off mid-sentence in the third winery entry. The task prompt doesn't clearly specify what was requested, but appears to be generating winery recommendations without a clear brief."
+        },
+        "accuracy": {
+          "score": 1,
+          "reason": "Contains significant factual errors: Beringer's address is wrong (should be St. Helena, not Napa Blvd), Rutherford Cellars appears to be fabricated (no such winery exists at that address), and several details like grape varieties and facilities seem invented rather than accurate."
+        },
+        "format": {
+          "score": 4,
+          "reason": "Professional memo format with clear headers, organized sections, and consistent structure for each winery entry. Well-formatted despite being incomplete."
+        },
+        "professionalism": {
+          "score": 2,
+          "reason": "While the tone and formatting appear professional, the factual inaccuracies and incomplete delivery would be problematic for a luxury concierge service where accuracy is paramount. Could damage client trust."
+        },
+        "specificity": {
+          "score": 3,
+          "reason": "Includes specific details like addresses, phone numbers, hours, and grape varieties, but many appear fabricated rather than researched. Mix of seemingly specific information that lacks actual accuracy."
+        }
+      },
+      "total_score": 12,
+      "max_score": 25,
+      "percentage": 48.0,
+      "overall_notes": "Response has professional formatting but suffers from incomplete delivery and significant factual inaccuracies that would be unacceptable for luxury concierge work requiring precision and reliability.",
+      "task_id": "2fa8e956-7b35-4c13-95dc-027f02be318b",
+      "task_type": "gdpval",
+      "sector": "Real Estate and Rental and Leasing",
+      "occupation": "Concierges"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 2,
+          "reason": "Response is incomplete - cuts off mid-sentence during Day 1 lunch description, missing remainder of itinerary and critical details. Task prompt itself appears truncated."
+        },
+        "accuracy": {
+          "score": 2,
+          "reason": "Multiple factual errors: 'ISL' is not Istanbul Airport code (IST), 'fourseasbosphorus.com' appears fabricated, links to services are generic/unverified, timing inconsistencies (two '09:00' entries, '11:00' repeated)."
+        },
+        "format": {
+          "score": 4,
+          "reason": "Excellent table structure and professional layout with clear sections, headers, and organization. Format is appropriate for executive concierge work, though incomplete."
+        },
+        "professionalism": {
+          "score": 2,
+          "reason": "While presentation is polished, the incomplete delivery, factual errors, and unverified links would be unusable for actual UHNW client service. Real concierge work demands 100% accuracy."
+        },
+        "specificity": {
+          "score": 3,
+          "reason": "Mix of specific details (dates, times, venue names, guide name 'Oguz') with generic placeholders and unverified information. Some authentic-sounding details but lacks true verification."
+        }
+      },
+      "total_score": 13,
+      "max_score": 25,
+      "percentage": 52.0,
+      "overall_notes": "Professional format and structure, but critically incomplete (cuts off mid-itinerary) with factual errors and unverified links that would be unacceptable for actual UHNW concierge service.",
+      "task_id": "0e4fe8cd-16d0-4f41-8247-6385b4762582",
+      "task_type": "gdpval",
+      "sector": "Real Estate and Rental and Leasing",
+      "occupation": "Concierges"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 2,
+          "reason": "Response is incomplete - cuts off mid-sentence at Step 5 and only covers Phase 1 of what should be a comprehensive rental agreement process. Missing critical steps like vehicle inspection, insurance options, contract signing, and vehicle handover."
+        },
+        "accuracy": {
+          "score": 4,
+          "reason": "The information provided is generally accurate for car rental procedures. Document verification, system checks, and contact information collection are standard industry practices. Minor issue with overstating security concerns in greeting explanation."
+        },
+        "format": {
+          "score": 4,
+          "reason": "Well-structured training manual format with clear headers, numbered steps, and 'Why is this necessary?' explanations. Good use of formatting elements like bold text and bullet points. Appropriate metadata at top."
+        },
+        "professionalism": {
+          "score": 3,
+          "reason": "Professional tone and structure, but incomplete delivery severely limits usability. What's present shows good training design principles with rationale for each step, but a trainee couldn't use this truncated guide independently."
+        },
+        "specificity": {
+          "score": 3,
+          "reason": "Mix of specific details (booking reference, customer ID, specific document types) and generic content (generic system names, placeholder location). Good specific rationales for procedures, but lacks operational specifics like system screenshots or exact field names."
+        }
+      },
+      "total_score": 16,
+      "max_score": 25,
+      "percentage": 64.0,
+      "overall_notes": "Well-formatted training guide with sound methodology, but critically incomplete - only covers initial customer engagement phase and cuts off abruptly, missing essential rental agreement components.",
+      "task_id": "a0ef404e-82a6-4507-bff1-633d7c8e0004",
+      "task_type": "gdpval",
+      "sector": "Real Estate and Rental and Leasing",
+      "occupation": "Counter and Rental Clerks"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 1,
+          "reason": "Response is incomplete - cuts off mid-sentence in the I Fund description. The task prompt itself is also truncated, but the response fails to address what appears to be a specific customer inquiry."
+        },
+        "accuracy": {
+          "score": 1,
+          "reason": "Contains major factual errors about TSP funds. F Fund is NOT 'Fidelity Funds' (it's the Fixed Income Index Fund). C Fund is NOT 'Columbia Funds' (it's the Common Stock Index Fund tracking S&P 500). S Fund does NOT track S&P 500 (it tracks small/mid-cap stocks). I Fund is NOT 'Invesco Funds' (it's the International Stock Index Fund). Fund descriptions are fundamentally wrong."
+        },
+        "format": {
+          "score": 3,
+          "reason": "Email format is appropriate with subject line, greeting, and organized sections with bullet points. However, the incomplete nature and cut-off text significantly detract from usability."
+        },
+        "professionalism": {
+          "score": 2,
+          "reason": "Tone is overly effusive and not aligned with government agency communication standards. Phrases like 'thrilled to assist' and 'wonderful to connect' are inappropriate for TSP customer service. The severe factual errors make this unusable without complete rewriting."
+        },
+        "specificity": {
+          "score": 2,
+          "reason": "Attempts to provide specific fund information but the specifics provided are incorrect. Generic phrases like 'navigating your retirement planning journey' add little value. The incorrect fund names and descriptions show lack of actual TSP knowledge."
+        }
+      },
+      "total_score": 9,
+      "max_score": 25,
+      "percentage": 36.0,
+      "overall_notes": "Response contains fundamental factual errors about TSP fund names and characteristics, is incomplete, and uses inappropriate tone for government agency communication. Would require complete rewriting to be usable.",
+      "task_id": "f3351922-dbdd-45da-85c5-e7110696bbe5",
+      "task_type": "gdpval",
+      "sector": "Finance and Insurance",
+      "occupation": "Customer Service Representatives"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 1,
+          "reason": "The task prompt is incomplete ('As part of your role,'), making it impossible to assess if the response meets requirements. The response itself is also incomplete, cutting off mid-sentence."
+        },
+        "accuracy": {
+          "score": 2,
+          "reason": "While AI in climate science is a real field, the response makes vague, unverifiable claims about specific studies (e.g., 'University of Cambridge' study in Nature) without proper citations. The general concepts are plausible but lack verifiable specificity."
+        },
+        "format": {
+          "score": 3,
+          "reason": "The piece follows a standard editorial/opinion article format with headline, byline, and structured paragraphs. However, it's incomplete and lacks conclusion, which significantly undermines the format."
+        },
+        "professionalism": {
+          "score": 2,
+          "reason": "The writing is competent but contains sweeping claims without proper sourcing, uses somewhat dramatic language ('precipice,' 'ethical imperative'), and is unfinished. An editor would need substantial verification and completion work."
+        },
+        "specificity": {
+          "score": 2,
+          "reason": "References specific publications (Nature, Science, Scientific American) and mentions Cambridge University, but details are vague and unverifiable. Lacks specific dates, study titles that can be confirmed, researcher names, or concrete data points."
+        }
+      },
+      "total_score": 10,
+      "max_score": 25,
+      "percentage": 40.0,
+      "overall_notes": "Incomplete response to an incomplete prompt. The editorial shows competent writing but lacks verifiable sources, is unfinished, and makes claims that cannot be substantiated.",
+      "task_id": "401a07f1-d57e-4bb0-889b-22de8c900f0e",
+      "task_type": "gdpval",
+      "sector": "Information",
+      "occupation": "Editors"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 1,
+          "reason": "The task prompt is incomplete (cuts off mid-sentence), and the model response is also incomplete (ends mid-sentence). Cannot assess if all requirements were addressed since the task itself is unclear."
+        },
+        "accuracy": {
+          "score": 3,
+          "reason": "The content that exists references legitimate journalistic standards (SPJ Code of Ethics) and includes reasonable ethical guidelines for conflict reporting, though some advice is generic and the incomplete nature prevents full assessment."
+        },
+        "format": {
+          "score": 4,
+          "reason": "Well-structured internal memo format with clear headers, sections, bullet points, and professional layout appropriate for editorial guidance documentation."
+        },
+        "professionalism": {
+          "score": 3,
+          "reason": "The tone and structure are professional and appropriate for a managing editor, but the incomplete nature and some vague advice ('never attempt to intervene') limit its practical utility as a working document."
+        },
+        "specificity": {
+          "score": 2,
+          "reason": "Mix of specific elements (SPJ Code reference, 'Least Biased' rating) and generic advice ('maintain safe distance,' 'focus on human impact'). Lacks concrete operational procedures, contact protocols, or specific decision-making frameworks."
+        }
+      },
+      "total_score": 13,
+      "max_score": 25,
+      "percentage": 52.0,
+      "overall_notes": "Professionally formatted guidance document with appropriate tone, but incomplete task prompt and response prevent full evaluation. Content is generic rather than actionable.",
+      "task_id": "afe56d05-dac8-47d7-a233-ad1d035ca5bd",
+      "task_type": "gdpval",
+      "sector": "Information",
+      "occupation": "Editors"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 1,
+          "reason": "The task prompt is cut off mid-sentence ('there are widely differi'), making it impossible to know what was requested. The response assumes accessibility guidelines were needed but this cannot be verified. Only delivers 1 incomplete document instead of apparent 3 promised."
+        },
+        "accuracy": {
+          "score": 3,
+          "reason": "Content about UK accessibility law and WCAG standards is generally accurate, though some claims are overstated (e.g., 'Google is currently de-indexing sites with poor accessibility' is not precisely accurate). Legal references are appropriate but penalties description is vague."
+        },
+        "format": {
+          "score": 3,
+          "reason": "Document structure is professional with clear sections and headings, but it's incomplete (cuts off mid-checklist). The promised 'three deliverables' are mentioned but only one partial document is provided."
+        },
+        "professionalism": {
+          "score": 2,
+          "reason": "While the tone is appropriate, the document is unfinished and cuts off abruptly. A professional would not deliver an incomplete checklist. The alarmist tone about legal action may be excessive for internal guidance."
+        },
+        "specificity": {
+          "score": 3,
+          "reason": "Includes specific references to WCAG 2.1/2.2, Equality Act 2010, and concrete metrics like 4.5:1 contrast ratios. However, many sections remain generic or incomplete, and practical implementation details are missing."
+        }
+      },
+      "total_score": 12,
+      "max_score": 25,
+      "percentage": 48.0,
+      "overall_notes": "Response demonstrates knowledge of accessibility standards but is fundamentally incomplete, cutting off mid-document and failing to deliver on promised deliverables. The truncated task prompt makes evaluation challenging.",
+      "task_id": "9a8c8e28-ce76-408b-83c3-488422892e58",
+      "task_type": "gdpval",
+      "sector": "Information",
+      "occupation": "Editors"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 1,
+          "reason": "The task prompt is incomplete - it cuts off mid-sentence ('interested in...'). The model generated data without knowing what the client actually wanted, making it impossible to properly address the request."
+        },
+        "accuracy": {
+          "score": 2,
+          "reason": "Contains several data inconsistencies (Apple listed twice in different sectors, Visa duplicated, incorrect market caps like Costco at 2.88T). The disclaimer about lacking 2025 data is appropriate, but the synthetic data has quality issues."
+        },
+        "format": {
+          "score": 3,
+          "reason": "Table format is appropriate for financial data presentation, but incomplete (cuts off mid-row). The structure would work for ECM analysis if the task were complete, but lacks context for what analysis is needed."
+        },
+        "professionalism": {
+          "score": 2,
+          "reason": "The extensive disclaimer is appropriate, but generating a comprehensive S&P 500 analysis without knowing the actual client question is not professional. An analyst should clarify requirements first rather than assume."
+        },
+        "specificity": {
+          "score": 3,
+          "reason": "Provides specific numerical data points (P/E ratios, yields, market caps) and mentions concrete valuation thresholds (15-20x P/E), but the data itself is synthetic and the analysis direction is speculative without knowing the full task."
+        }
+      },
+      "total_score": 11,
+      "max_score": 25,
+      "percentage": 44.0,
+      "overall_notes": "The response attempts to provide detailed financial data but suffers from an incomplete task prompt and data quality issues. Without knowing what the client actually wanted, the comprehensive S&P 500 table may be entirely off-target.",
+      "task_id": "8079e27d-b6f3-4f75-a9b5-db27903c798d",
+      "task_type": "gdpval",
+      "sector": "Finance and Insurance",
+      "occupation": "Financial and Investment Analysts"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 1,
+          "reason": "Task prompt is incomplete (cuts off mid-sentence), and the response only delivers 3 of 5 promised slides with Slide 3 cut off mid-content. Cannot fully evaluate against unclear requirements."
+        },
+        "accuracy": {
+          "score": 1,
+          "reason": "Contains fabricated information presented as fact. RethinkX appears to be a think tank, not a logistics robotics company. DHL eCommerce is not private (part of Deutsche Post DHL Group). Valuations and funding figures appear entirely invented without disclaimers."
+        },
+        "format": {
+          "score": 3,
+          "reason": "Structure follows PowerPoint slide format appropriately with titles and bullet points, but incomplete delivery (only 3 of 5 slides, last one cut off) and lacks visual hierarchy guidance that real deck would need."
+        },
+        "professionalism": {
+          "score": 1,
+          "reason": "Presenting fabricated companies, incorrect ownership structures, and made-up financial data as fact would be professionally disastrous for an investment banking MD. Would damage credibility and potentially expose firm to liability."
+        },
+        "specificity": {
+          "score": 2,
+          "reason": "Includes specific numbers for valuations and funding, but these appear fabricated rather than researched. Company descriptions are generic. Lacks deal rationale, synergies, market sizing, or actionable investment recommendations expected in IB materials."
+        }
+      },
+      "total_score": 8,
+      "max_score": 25,
+      "percentage": 32.0,
+      "overall_notes": "Response contains fabricated financial data and company information that would be unusable and potentially harmful in a real investment banking context. Incomplete prompt makes full evaluation difficult, but accuracy issues are disqualifying.",
+      "task_id": "e21cd746-404d-4602-b9d2-01d2812c5b87",
+      "task_type": "gdpval",
+      "sector": "Finance and Insurance",
+      "occupation": "Financial and Investment Analysts"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 2,
+          "reason": "Task prompt is incomplete (cuts off at 'in N'), and the response is itself incomplete, ending mid-slide 5. Major sections appear missing."
+        },
+        "accuracy": {
+          "score": 3,
+          "reason": "LatAm fintech growth trends are directionally accurate for 2023, but some figures like '$50B+ TAM by 2026' lack sources and percentages appear generic rather than data-driven."
+        },
+        "format": {
+          "score": 4,
+          "reason": "Proper PowerPoint slide structure with titles, bullet points, and logical flow. Uses appropriate investment banking presentation conventions."
+        },
+        "professionalism": {
+          "score": 3,
+          "reason": "Presentation framework is professionally structured with executive summary and strategic framing, but placeholder text ([Client Name], [Your Name]) and incomplete content reduce usability."
+        },
+        "specificity": {
+          "score": 2,
+          "reason": "Contains mostly high-level generalizations about LatAm fintech. Lacks specific company examples, deal comps, regulatory details, or actionable investment theses expected from MD-level work."
+        }
+      },
+      "total_score": 14,
+      "max_score": 25,
+      "percentage": 56.0,
+      "overall_notes": "Professionally formatted but incomplete presentation with generic content lacking the specific market intelligence, deal opportunities, and actionable recommendations expected from an investment banking MD pitch.",
+      "task_id": "9e8607e7-a38a-491f-ace1-e5ea7dc477cb",
+      "task_type": "gdpval",
+      "sector": "Finance and Insurance",
+      "occupation": "Financial and Investment Analysts"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 1,
+          "reason": "Response is incomplete - cuts off mid-function and only presents setup without actual pricing implementations, comparative analysis, or recommendations promised in the executive summary"
+        },
+        "accuracy": {
+          "score": 2,
+          "reason": "Contains significant technical errors including incorrect binomial tree parameter formulas, nonsensical random walk implementation, and the last function ends with 'np.rand' which isn't valid Python. The mathematical framework is fundamentally flawed"
+        },
+        "format": {
+          "score": 3,
+          "reason": "Starts with appropriate structure (executive summary, code sections) typical for quantitative research, but incomplete delivery undermines the format"
+        },
+        "professionalism": {
+          "score": 1,
+          "reason": "Unusable in professional context - incomplete code, mathematical errors, and lack of actual analysis make this unsuitable even as a starting point for a trading desk"
+        },
+        "specificity": {
+          "score": 2,
+          "reason": "Mentions specific methods (Binomial Trees, Finite Differences, Monte Carlo) and includes some technical parameters, but implementations are either missing or incorrect, with generic placeholder-like code"
+        }
+      },
+      "total_score": 9,
+      "max_score": 25,
+      "percentage": 36.0,
+      "overall_notes": "Incomplete submission with fundamental mathematical and coding errors that would be unusable for quantitative trading purposes. Lacks the comparative analysis and production recommendations it promises.",
+      "task_id": "c7d83f01-2874-4876-b7fd-52582ec99e1a",
+      "task_type": "gdpval",
+      "sector": "Finance and Insurance",
+      "occupation": "Financial and Investment Analysts"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 2,
+          "reason": "Response is incomplete - cuts off mid-sentence on Slide 2. Missing critical components of a growth strategy including financial projections, implementation roadmap, resource requirements, risk analysis, and success metrics."
+        },
+        "accuracy": {
+          "score": 1,
+          "reason": "Contains fundamental factual errors: Uber and Grab don't operate in South Korea (dominated by Kakao Mobility). Market data appears fabricated. Misunderstands Korean taxi market structure and regulatory environment completely."
+        },
+        "format": {
+          "score": 3,
+          "reason": "Presentation format is appropriate for strategy delivery with clear slide structure and executive summary, but incomplete delivery undermines format effectiveness."
+        },
+        "professionalism": {
+          "score": 2,
+          "reason": "Professional tone and structure initially, but the incomplete nature and factual errors would make this unusable. A real CEO would immediately question the market research credibility."
+        },
+        "specificity": {
+          "score": 2,
+          "reason": "Attempts specific details (market share percentages, timelines, strategic imperatives) but most are either fabricated or not grounded in Korean market reality. Generic strategies not tailored to actual competitive landscape."
+        }
+      },
+      "total_score": 10,
+      "max_score": 25,
+      "percentage": 40.0,
+      "overall_notes": "Incomplete response with major factual errors about Korean ride-hailing market. Professional format cannot compensate for fundamental misunderstanding of competitive landscape and regulatory environment.",
+      "task_id": "a1963a68-1bea-4bb1-b7e0-145c92a57449",
+      "task_type": "gdpval",
+      "sector": "Finance and Insurance",
+      "occupation": "Financial Managers"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 2,
+          "reason": "The response is incomplete - cuts off mid-sentence in the loyalty section. The task prompt itself appears truncated ('Create a...'), but the model should have either requested clarification or provided a complete deliverable based on reasonable assumptions."
+        },
+        "accuracy": {
+          "score": 4,
+          "reason": "Content is professionally sound with accurate understanding of retail channels, customer lifecycle strategies, and cosmetics distribution. Terminology and concepts are appropriately used for the wholesale/retail supervisory context."
+        },
+        "format": {
+          "score": 4,
+          "reason": "Well-structured as a presentation slide with clear visual layout suggestions, hierarchical organization, and distinct sections. Appropriate formatting for a strategic presentation, though incomplete execution undermines the score."
+        },
+        "professionalism": {
+          "score": 3,
+          "reason": "The content quality is professional and strategically sound, but the incomplete delivery (cutting off mid-sentence) makes it unusable without significant completion work. A professional would need to finish and refine it substantially."
+        },
+        "specificity": {
+          "score": 4,
+          "reason": "Includes concrete, actionable details like 'Signature Sets,' 'Brand Ambassador training,' 'VIP concierge services,' and 'Dynamic CRM' with tiered loyalty programs. Avoids generic platitudes and provides channel-specific tactics."
+        }
+      },
+      "total_score": 17,
+      "max_score": 25,
+      "percentage": 68.0,
+      "overall_notes": "Strong strategic thinking and professional content, but critically undermined by incomplete delivery that cuts off mid-sentence, making it unusable without substantial completion work.",
+      "task_id": "ec591973-04d5-48c0-981c-1ab2fcec2dc1",
+      "task_type": "gdpval",
+      "sector": "Wholesale Trade",
+      "occupation": "First-Line Supervisors of Non-Retail Sales Workers"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 2,
+          "reason": "The task prompt appears incomplete (cuts off mid-sentence), but the response assumes a specific task about creating an exchange program. Without knowing the full requirements, the response may be addressing an assumed rather than stated task."
+        },
+        "accuracy": {
+          "score": 4,
+          "reason": "The exchange program details are internally consistent and professionally sound. The process flow is logical, fees are reasonable, and policies like credit-worthiness and seasonal limits are appropriate for wholesale operations."
+        },
+        "format": {
+          "score": 4,
+          "reason": "Both deliverables are well-structured: a clear one-page overview with organized sections, and a properly formatted authorization form. The Excel form is presented as text but structure is appropriate. Minor deduction for not being actual Excel."
+        },
+        "professionalism": {
+          "score": 4,
+          "reason": "The content reads professionally with clear policies, proper business terminology, and appropriate tone for B2B communications. The program overview is concise and actionable, though could use minor refinement in layout."
+        },
+        "specificity": {
+          "score": 4,
+          "reason": "Includes concrete details like $5.00 restocking fee, specific warehouse address and phone, authorization number process, and clear eligibility criteria. Not generic - tailored to a wholesale footwear exchange scenario."
+        }
+      },
+      "total_score": 18,
+      "max_score": 25,
+      "percentage": 72.0,
+      "overall_notes": "Strong response that creates a coherent exchange program with appropriate policies and documentation, though the incomplete task prompt makes it difficult to verify if all requirements were met.",
+      "task_id": "62f04c2f-e0f7-4710-876c-54ee9c2e8256",
+      "task_type": "gdpval",
+      "sector": "Wholesale Trade",
+      "occupation": "First-Line Supervisors of Non-Retail Sales Workers"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 2,
+          "reason": "The response provides only the header, purpose, and definitions sections. Critical sections like procedures, responsibilities, training requirements, privacy protections, data retention, supervision, violations/discipline, and implementation are entirely missing. The document appears to cut off mid-policy."
+        },
+        "accuracy": {
+          "score": 3,
+          "reason": "The content present is generally accurate regarding FAA Part 107, drone terminology, and use cases. However, the definition of UAS contains confusing language about '1,000 feet radius' that doesn't align with standard aviation definitions. References to legitimate frameworks are appropriate."
+        },
+        "format": {
+          "score": 4,
+          "reason": "The formatting follows professional policy manual conventions with appropriate headers, document control information, section numbering, and structured layout. The header block, metadata, and sectioning are well-organized and mirror real police manual formatting standards."
+        },
+        "professionalism": {
+          "score": 2,
+          "reason": "While the existing sections are professionally written, a policy manual that only contains purpose and definitions without actual operational procedures, limitations, accountability measures, or implementation guidance is fundamentally incomplete and unusable for its intended purpose."
+        },
+        "specificity": {
+          "score": 3,
+          "reason": "The purpose section provides specific use cases (high-risk emergencies, vehicle pursuits) and the header includes specific reference numbers and organizational roles. However, the definitions are somewhat generic, and without the procedural sections, the document lacks the operational specificity needed for actual implementation."
+        }
+      },
+      "total_score": 14,
+      "max_score": 25,
+      "percentage": 56.0,
+      "overall_notes": "Well-formatted introduction to a drone policy with appropriate framework, but severely incomplete\u2014missing all operational procedures, accountability measures, and implementation guidance that would make this a functional policy document.",
+      "task_id": "8c823e32-537c-42b2-84ba-635d63c2853a",
+      "task_type": "gdpval",
+      "sector": "Government",
+      "occupation": "First-Line Supervisors of Police and Detectives"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 2,
+          "reason": "Report is cut off mid-sentence and missing critical sections including vendor recommendations, cost analysis, implementation timeline, and conclusion - essential components for a procurement report."
+        },
+        "accuracy": {
+          "score": 1,
+          "reason": "Contains a fundamental error: .357 Magnum is described as a 'subsonic cartridge' for rifles, when it's actually a revolver cartridge not used in duty rifles. The mathematical formula presented is nonsensical for calculating rifle needs. These are disqualifying errors for a firearms procurement report."
+        },
+        "format": {
+          "score": 4,
+          "reason": "Professional memo format with proper header, sections, and attempted mathematical presentation. Structure is appropriate for a formal police report, though incomplete."
+        },
+        "professionalism": {
+          "score": 2,
+          "reason": "While formatting appears professional, the factual errors about ammunition and the incomplete nature make this unusable without complete rewriting. A firearms training coordinator would lose credibility submitting this."
+        },
+        "specificity": {
+          "score": 2,
+          "reason": "Includes specific numbers (1,325 rifles, 750 officers, dates) but the specificity is undermined by incorrect technical details about caliber and unrealistic mathematical models. Lacks vendor specifics, cost details, or actual rifle platform recommendations."
+        }
+      },
+      "total_score": 11,
+      "max_score": 25,
+      "percentage": 44.0,
+      "overall_notes": "Report contains critical factual errors about firearms and is incomplete, making it unusable despite acceptable formatting. The recommendation of .357 Magnum for duty rifles reveals fundamental lack of subject matter knowledge.",
+      "task_id": "eb54f575-93f9-408b-b9e0-f1208a0b6759",
+      "task_type": "gdpval",
+      "sector": "Government",
+      "occupation": "First-Line Supervisors of Police and Detectives"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 2,
+          "reason": "Response is incomplete - cuts off mid-sentence in the Terry Stops section. The task prompt itself is also incomplete ('You are newl'), making it unclear what the full assignment required."
+        },
+        "accuracy": {
+          "score": 1,
+          "reason": "Contains serious legal errors: mischaracterizes Fourth Amendment exceptions, incorrectly describes 'situational immunity,' confuses stop-and-frisk standards, and cites Kentucky statutes (KRS 503) that actually govern use of force, not search and seizure law."
+        },
+        "format": {
+          "score": 4,
+          "reason": "Well-structured as a memorandum with clear headers, tables, and bullet points appropriate for a quick reference guide. Professional formatting suitable for internal police communications."
+        },
+        "professionalism": {
+          "score": 2,
+          "reason": "While formatted professionally, the legal inaccuracies make this dangerously unusable. Could expose the agency to liability if officers relied on incorrect legal standards. Would require complete rewrite, not just editing."
+        },
+        "specificity": {
+          "score": 3,
+          "reason": "Includes specific categories and examples (plain view, exigent circumstances, comparison tables), but many definitions are vague or incorrect. Attempts Kentucky-specific references but misapplies statutes."
+        }
+      },
+      "total_score": 12,
+      "max_score": 25,
+      "percentage": 48.0,
+      "overall_notes": "Document has professional formatting but contains critical legal errors that make it unsuitable for law enforcement use. Incomplete and misapplies Kentucky statutes to wrong legal areas.",
+      "task_id": "11e1b169-5fb6-4d79-8a83-82ddf4987a85",
+      "task_type": "gdpval",
+      "sector": "Government",
+      "occupation": "First-Line Supervisors of Police and Detectives"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 2,
+          "reason": "The response cuts off mid-sentence in the Definitions section and never addresses the actual procedure for processing requests, approval workflows, timelines, or the form mentioned in the prompt. Major sections are missing."
+        },
+        "accuracy": {
+          "score": 3,
+          "reason": "The content present is generally sound for a police policy document, but includes some questionable elements like 'Chairman of the Police Department' (unusual title) and 'Division of Parole Chief' which may not exist in all police departments."
+        },
+        "format": {
+          "score": 4,
+          "reason": "The document follows appropriate general order/policy format with headers, numbered sections, and professional structure. However, it's incomplete and cuts off abruptly."
+        },
+        "professionalism": {
+          "score": 3,
+          "reason": "The tone and language are professional and appropriate for a law enforcement policy, but the incomplete nature and some organizational structure questions (multiple sign-offs, unclear chain of command) would require substantial revision before use."
+        },
+        "specificity": {
+          "score": 2,
+          "reason": "While it includes some specific elements like order numbers and effective dates, it lacks concrete procedural steps, timelines, form requirements, and approval processes that would make it actionable. Much of the content is high-level and generic."
+        }
+      },
+      "total_score": 14,
+      "max_score": 25,
+      "percentage": 56.0,
+      "overall_notes": "The response starts appropriately as a formal policy document but is incomplete, cutting off mid-section without providing the actual procedures, forms, or workflows needed to process training requests.",
+      "task_id": "a95a5829-34bb-40f3-993b-558aed6dcdef",
+      "task_type": "gdpval",
+      "sector": "Government",
+      "occupation": "First-Line Supervisors of Police and Detectives"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 1,
+          "reason": "The task prompt is incomplete (cuts off mid-sentence), but the response creates an entirely invented document unrelated to what a Homeland Security Unit Lieutenant would actually do. It doesn't address supervision, operational planning, or any typical supervisory duties."
+        },
+        "accuracy": {
+          "score": 1,
+          "reason": "Contains major inaccuracies: local police departments don't report to 'Department of Homeland Security,' the form conflates private sector threats with DHS protocols incorrectly, and misrepresents legal authorization requirements for background checks. The entire premise is institutionally incorrect."
+        },
+        "format": {
+          "score": 3,
+          "reason": "The form itself is well-structured with clear sections and tables, showing organizational effort. However, it's the wrong type of deliverable for a unit commander supervisory role."
+        },
+        "professionalism": {
+          "score": 2,
+          "reason": "While formatted professionally, the content would not be usable by an actual police lieutenant. It creates legally questionable protocols, misrepresents departmental authority, and contains privacy/civil rights concerns that would not pass legal review."
+        },
+        "specificity": {
+          "score": 3,
+          "reason": "Includes specific fields, checkboxes, and procedures, but they're applied to an incorrect scenario. The specificity doesn't compensate for fundamental misunderstanding of the role and legal framework."
+        }
+      },
+      "total_score": 10,
+      "max_score": 25,
+      "percentage": 40.0,
+      "overall_notes": "Response invents an inappropriate threat assessment form with institutional and legal inaccuracies rather than addressing actual unit commander supervisory responsibilities. Shows formatting ability but fundamental misunderstanding of law enforcement structure and authority.",
+      "task_id": "22c0809b-f8db-489e-93b3-b4da225e3e0e",
+      "task_type": "gdpval",
+      "sector": "Government",
+      "occupation": "First-Line Supervisors of Police and Detectives"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 1,
+          "reason": "The task prompt is cut off mid-sentence ('Recently, new') making it impossible to know the full requirements. The response addresses creating visual/collection content but never mentions client outreach, appointments, or communication protocols which are explicitly stated as core responsibilities."
+        },
+        "accuracy": {
+          "score": 2,
+          "reason": "While the luxury fashion terminology and collection structure are plausible, the response creates a fictional brand and collection rather than addressing real client management tasks. The content is coherent but misdirected from the stated role of managing client outreach and appointments."
+        },
+        "format": {
+          "score": 3,
+          "reason": "The memo format and visual portfolio structure are professionally organized with clear headings and sections. However, this appears to be the wrong deliverable type - it should focus on client communication templates and appointment protocols rather than collection lookbooks."
+        },
+        "professionalism": {
+          "score": 2,
+          "reason": "The writing quality is polished and uses appropriate luxury retail language, but it fundamentally misunderstands the task. A senior client advisor focused on appointments would not typically create detailed visual collection portfolios - this is marketing/merchandising work."
+        },
+        "specificity": {
+          "score": 4,
+          "reason": "The collection details are highly specific with concrete color names, fabric descriptions, and styling details. However, this specificity is applied to the wrong task - there are no specific client outreach scripts, appointment booking processes, or communication templates."
+        }
+      },
+      "total_score": 12,
+      "max_score": 25,
+      "percentage": 48.0,
+      "overall_notes": "The response demonstrates strong writing ability and detailed product knowledge but completely misinterprets the core task of client outreach and appointment management, instead creating a visual merchandising document.",
+      "task_id": "bd72994f-5659-4084-9fab-fc547d1efe3b",
+      "task_type": "gdpval",
+      "sector": "Retail Trade",
+      "occupation": "First-Line Supervisors of Retail Sales Workers"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 2,
+          "reason": "Document is incomplete - cuts off mid-sentence in section 5 (Authority). Missing crucial sections on how to actually overcome objections, practice exercises, role-play scenarios, or implementation guidance that would be expected in a training document."
+        },
+        "accuracy": {
+          "score": 4,
+          "reason": "Content is professionally sound and demonstrates good understanding of sales objection handling. The five objection types (Price, Need, Urgency, Trust, Authority) are standard sales frameworks and appropriate for bridal retail context."
+        },
+        "format": {
+          "score": 4,
+          "reason": "Well-structured Word document format with clear hierarchy, headers, bullet points, and professional layout. Follows logical progression from overview to specifics, though incomplete."
+        },
+        "professionalism": {
+          "score": 3,
+          "reason": "The completed portions are professionally written with appropriate tone and business language. However, as an incomplete document that cuts off abruptly, it would require substantial work before being usable for actual team training."
+        },
+        "specificity": {
+          "score": 3,
+          "reason": "Mix of specific bridal retail examples ('undergarments,' 'wedding dress,' 'casual party') and generic sales concepts. Would benefit from more detailed bridal-specific scenarios, actual response scripts, and concrete techniques for this particular retail context."
+        }
+      },
+      "total_score": 16,
+      "max_score": 25,
+      "percentage": 64.0,
+      "overall_notes": "Solid foundation with professional structure and accurate sales concepts, but critically incomplete - cuts off mid-section and lacks the practical 'how-to' guidance essential for training staff to actually overcome objections.",
+      "task_id": "8f9e8bcd-6102-40da-ab76-23f51d8b21fa",
+      "task_type": "gdpval",
+      "sector": "Retail Trade",
+      "occupation": "General and Operations Managers"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 1,
+          "reason": "The response completely misunderstands the task. It provides HTML code claiming to be an Excel file for a planogram template, when the task asks the Regional Director to manage meat/seafood departments and Team Leaders, not create technical files."
+        },
+        "accuracy": {
+          "score": 1,
+          "reason": "The response contains fundamental technical errors - HTML code cannot be saved as .xlsx and opened in Excel. The instructions are factually incorrect and would not work. Additionally, it misidentifies the core management task."
+        },
+        "format": {
+          "score": 1,
+          "reason": "Completely wrong format. The response provides truncated HTML/CSS code instead of any business management deliverable (policy document, communication plan, operations guide, etc.) appropriate for a Regional Director role."
+        },
+        "professionalism": {
+          "score": 1,
+          "reason": "Not usable whatsoever. A Regional Director would find this response confusing and irrelevant to their actual responsibilities of leading teams, setting standards, and managing operations across multiple store locations."
+        },
+        "specificity": {
+          "score": 2,
+          "reason": "While the HTML code shows some specific technical details (CSS styling, grid layouts), these details are entirely irrelevant to the retail management task. No specific operational guidance, KPIs, or department management practices are provided."
+        }
+      },
+      "total_score": 6,
+      "max_score": 25,
+      "percentage": 24.0,
+      "overall_notes": "The response fundamentally misunderstands the task, providing non-functional technical code instead of management-focused content appropriate for a Regional Director overseeing meat and seafood operations.",
+      "task_id": "0fad6023-767b-42c1-a1b3-027cd4f583cb",
+      "task_type": "gdpval",
+      "sector": "Retail Trade",
+      "occupation": "General and Operations Managers"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 2,
+          "reason": "Response cuts off mid-sentence in section B and never addresses critical safety areas like fresh foods safety, emergency procedures, fire safety, or employee training that would be essential for a comprehensive monthly safety program in a grocery retailer."
+        },
+        "accuracy": {
+          "score": 4,
+          "reason": "Content provided is technically sound with appropriate compliance terminology, realistic inspection criteria, and reasonable thresholds (100% target with 10-item deviation allowance), though some criteria seem overly strict for retail operations."
+        },
+        "format": {
+          "score": 4,
+          "reason": "Well-structured document with clear headers, version control, distribution list, and a logical table format for checklists. Professional document formatting appropriate for operational use, though incomplete."
+        },
+        "professionalism": {
+          "score": 3,
+          "reason": "Good professional tone and structure with proper stakeholder identification and compliance framework, but the incomplete delivery (cut-off mid-section) makes it unusable without significant completion work."
+        },
+        "specificity": {
+          "score": 4,
+          "reason": "Includes concrete, measurable criteria for each inspection item with specific details like 'upright, unobstructed, and legible' for signage and clear score columns. Avoids generic statements in favor of actionable inspection points."
+        }
+      },
+      "total_score": 17,
+      "max_score": 25,
+      "percentage": 68.0,
+      "overall_notes": "Strong start with professional formatting and specific inspection criteria, but critically incomplete\u2014cuts off mid-document and missing essential safety categories for grocery retail operations like food safety, fire systems, and emergency protocols.",
+      "task_id": "02314fc6-a24e-42f4-a8cd-362cae0f0ec1",
+      "task_type": "gdpval",
+      "sector": "Retail Trade",
+      "occupation": "General and Operations Managers"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 2,
+          "reason": "Response is incomplete - the task prompt cuts off mid-sentence ('follows the process leadership of your R'), and the response itself is truncated (PowerPoint deck not finished, slide 1 visual suggestion incomplete). Cannot assess if all requirements were addressed since the full task is not visible."
+        },
+        "accuracy": {
+          "score": 4,
+          "reason": "The content provided appears factually sound for retail operations. The Excel template structure is logical with appropriate fields for promotion tracking (pricing tiers, projection metrics, dates). No obvious factual errors in the completed portions."
+        },
+        "format": {
+          "score": 4,
+          "reason": "The Excel template is well-structured with clear sections and appropriate tables. The PowerPoint outline follows standard presentation format. Good use of headers and organization, though the incomplete nature prevents full assessment."
+        },
+        "professionalism": {
+          "score": 3,
+          "reason": "The completed portions show professional structure and appropriate business language. However, the incomplete deliverable (cut-off PowerPoint, truncated visual suggestion) would not be usable without significant completion work. Professional in tone but not ready for use."
+        },
+        "specificity": {
+          "score": 4,
+          "reason": "Strong specificity in completed sections - includes concrete examples (PROMO-2024-001, specific promotion types, detailed merchandising notes, multiple pricing tiers). Fields are well-defined with relevant retail-specific details rather than generic placeholders."
+        }
+      },
+      "total_score": 17,
+      "max_score": 25,
+      "percentage": 68.0,
+      "overall_notes": "Well-structured and professionally designed template with retail-specific details, but the response is incomplete with both the task prompt and model response cutting off mid-content, preventing full evaluation and usability.",
+      "task_id": "4d61a19a-8438-4d4c-9fc2-cf167e36dcd6",
+      "task_type": "gdpval",
+      "sector": "Retail Trade",
+      "occupation": "General and Operations Managers"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 2,
+          "reason": "Response is incomplete - cuts off mid-sentence in Phase 1 description. The task prompt itself is also truncated, but the response doesn't address full end-to-end processing that would be expected."
+        },
+        "accuracy": {
+          "score": 4,
+          "reason": "The logistics concepts, process flow logic, and classification approach are technically sound and reflect real industrial engineering practices. Minor deduction for incomplete content preventing full assessment."
+        },
+        "format": {
+          "score": 4,
+          "reason": "Well-structured with clear sections, appropriate use of Mermaid diagram syntax, and professional document hierarchy. Would be excellent if complete, but truncation affects usability."
+        },
+        "professionalism": {
+          "score": 3,
+          "reason": "Strong professional tone and organization, but the incomplete delivery significantly undermines usability. A real engineer would need to finish writing substantial portions before using this."
+        },
+        "specificity": {
+          "score": 4,
+          "reason": "Includes specific details like weight verification steps, error logging protocols, and concrete decision points. Good use of logistics-specific terminology and actionable procedures rather than generic process language."
+        }
+      },
+      "total_score": 17,
+      "max_score": 25,
+      "percentage": 68.0,
+      "overall_notes": "Strong professional structure and accurate logistics engineering content, but significantly incomplete with text cutting off mid-process. Would require substantial completion before real-world use.",
+      "task_id": "8a7b6fca-60cc-4ae3-b649-971753cbf8b9",
+      "task_type": "gdpval",
+      "sector": "Manufacturing",
+      "occupation": "Industrial Engineers"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 2,
+          "reason": "Response is cut off mid-sentence and only presents a hardware specification table. Missing critical sections like implementation plan, safety analysis, automation strategy, visibility enhancement details, risk assessment, and recommendations."
+        },
+        "accuracy": {
+          "score": 3,
+          "reason": "Hardware selections show some technical knowledge (Ethernet/IP, Modbus TCP protocols), but contains questionable choices. Ouster OSLO-3D and Intel iRealCam 1.0 appear to be fabricated or misidentified models. OmniVision OV8851 is a smartphone camera sensor, not an industrial camera system. Pricing seems unrealistic for industrial LIDAR."
+        },
+        "format": {
+          "score": 3,
+          "reason": "Report header and table structure are professional and well-organized. However, the document is incomplete (cuts off at 'Pressure Mats (Operat'). The table format itself is clear and follows good technical documentation practices."
+        },
+        "professionalism": {
+          "score": 2,
+          "reason": "Header and structure suggest professional intent, but the incomplete delivery, questionable product selections, and abrupt cutoff make this unusable without substantial rework. A professional would need to verify all hardware models and complete missing sections."
+        },
+        "specificity": {
+          "score": 3,
+          "reason": "Provides specific model numbers, protocols, and pricing, which shows attempt at detailed specification. However, specificity is undermined by apparently incorrect product models and generic justification text that doesn't deeply address the actual work cell configuration mentioned (6 CNC machines, AMR, Parker drives, rail)."
+        }
+      },
+      "total_score": 13,
+      "max_score": 25,
+      "percentage": 52.0,
+      "overall_notes": "Response shows structured approach with detailed hardware table but is incomplete, contains questionable product selections, and lacks critical analysis sections needed for a comprehensive industrial engineering solution.",
+      "task_id": "40a99a31-42d6-4f23-b3ec-8f591afe25b6",
+      "task_type": "gdpval",
+      "sector": "Manufacturing",
+      "occupation": "Industrial Engineers"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 1,
+          "reason": "Document only contains a preamble/header with client name and location. Missing all essential will provisions: executor appointment, beneficiaries, asset distribution, guardianship provisions, debts/taxes clause, and witness attestation. The response appears incomplete with excessive blank space filling the rest."
+        },
+        "accuracy": {
+          "score": 2,
+          "reason": "The preamble language contains some appropriate legal terminology, but includes a problematic 'penalty of perjury' declaration that is not standard Texas will language. The date shows May 2025 when the task states April 2023, creating a future-dating error."
+        },
+        "format": {
+          "score": 2,
+          "reason": "Basic heading structure is present but the document is fundamentally incomplete. The excessive blank lines (200+ line breaks) suggest a formatting error or incomplete generation rather than proper document structure."
+        },
+        "professionalism": {
+          "score": 1,
+          "reason": "Not usable as a starting point for a real will. An attorney would need to draft the entire substantive document from scratch. The disclaimer is appropriate but the incomplete document body makes this unprofessional for client delivery."
+        },
+        "specificity": {
+          "score": 1,
+          "reason": "Only provides generic client name (Grace J. Parsons) and location (Austin, Texas). Contains no specific provisions for asset distribution, executor duties, contingencies, or any substantive testamentary wishes that would make this a functional will."
+        }
+      },
+      "total_score": 7,
+      "max_score": 25,
+      "percentage": 28.0,
+      "overall_notes": "Response is critically incomplete, providing only a preamble with no substantive will provisions. The excessive blank space and missing essential elements make this unusable for legal practice.",
+      "task_id": "cd9efc18-d14a-4f69-8531-5d178a08084d",
+      "task_type": "gdpval",
+      "sector": "Professional, Scientific, and Technical Services",
+      "occupation": "Lawyers"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 1,
+          "reason": "The task prompt is incomplete ('Avalon is a c' cuts off), but the response appears to reference a full fact pattern not provided. The memo itself is also incomplete, ending mid-sentence. Cannot assess full task completion."
+        },
+        "accuracy": {
+          "score": 2,
+          "reason": "Contains significant legal errors. Section 122 DGCL does not contain the quoted language about detrimental transactions. The legal framework cited is partially accurate (Section 141) but misapplied. The analysis conflates different legal concepts incorrectly."
+        },
+        "format": {
+          "score": 4,
+          "reason": "Professional memorandum format is appropriate with proper headers, section divisions, and executive summary. Structure follows standard legal memo conventions well, despite being incomplete."
+        },
+        "professionalism": {
+          "score": 2,
+          "reason": "While formatted professionally, the incomplete nature, fabricated statute citations, and abrupt ending make this unusable. A lawyer could not present this to a client or use it as a starting point without complete rewriting."
+        },
+        "specificity": {
+          "score": 3,
+          "reason": "Contains specific references to Delaware law, case law frameworks, and detailed fact pattern (Velridge, Marcus Davenholt, stockholders' agreement). However, some analysis is generic, and the incomplete response limits evaluation of depth."
+        }
+      },
+      "total_score": 12,
+      "max_score": 25,
+      "percentage": 48.0,
+      "overall_notes": "The response demonstrates legal memo formatting skills but contains fabricated statute citations, legal inaccuracies, and is incomplete, making it professionally unusable despite appropriate structure.",
+      "task_id": "a97369c7-e5cf-40ca-99e8-d06f81c57d53",
+      "task_type": "gdpval",
+      "sector": "Professional, Scientific, and Technical Services",
+      "occupation": "Lawyers"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 2,
+          "reason": "Response is incomplete - cuts off mid-sentence and doesn't provide recommended actions, next steps, or conclusion. Task prompt itself appears truncated but response should acknowledge this."
+        },
+        "accuracy": {
+          "score": 2,
+          "reason": "Contains significant errors: CCPA is misnamed as 'CPA', incorrectly states CCPA excludes minors under 16 (it actually provides ADDITIONAL protections), confuses collection vs. sale consent requirements, and misrepresents both COPPA and CCPA standards."
+        },
+        "format": {
+          "score": 4,
+          "reason": "Memorandum format is appropriate for legal analysis with proper headers, sections, and structure. Well-organized with clear headings, though incomplete."
+        },
+        "professionalism": {
+          "score": 2,
+          "reason": "Contains legal errors that could mislead a client. Uses placeholder 'Mr. ABC' and fabricated date. The incomplete nature makes it unprofessional and unusable without significant revision."
+        },
+        "specificity": {
+          "score": 3,
+          "reason": "Attempts specific legal analysis citing COPPA and CCPA with some concrete details about requirements, but lacks case citations, specific regulatory references (e.g., 16 CFR Part 312), or YouTube's actual practices and history."
+        }
+      },
+      "total_score": 13,
+      "max_score": 25,
+      "percentage": 52.0,
+      "overall_notes": "The response demonstrates understanding of memo format but contains critical legal inaccuracies about COPPA and CCPA, is incomplete, and would require substantial revision before use.",
+      "task_id": "3f625cb2-f40e-4ead-8a97-6924356d5989",
+      "task_type": "gdpval",
+      "sector": "Professional, Scientific, and Technical Services",
+      "occupation": "Lawyers"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 1,
+          "reason": "The task prompt is cut off mid-sentence ('branc'), making it impossible to know what was requested. The AI created a share subscription agreement without any clear instruction to do so, addressing a task that may not have been asked for."
+        },
+        "accuracy": {
+          "score": 2,
+          "reason": "Contains several legal inaccuracies: references PSLRA incorrectly (it's litigation reform, not investor definition law), confuses accredited investor definitions, and has structural errors like defining 'Parties' twice. Some correct legal language exists but mixed with errors."
+        },
+        "format": {
+          "score": 4,
+          "reason": "The document follows proper legal agreement formatting with appropriate sections, recitals, definitions, and structural elements typical of subscription agreements. However, it's incomplete, cutting off mid-definition."
+        },
+        "professionalism": {
+          "score": 2,
+          "reason": "While it has professional legal document appearance, the disclaimer at the top is overly cautious and unusual for client work, the document is incomplete, and legal errors would require substantial rewriting before use."
+        },
+        "specificity": {
+          "score": 3,
+          "reason": "Includes specific details like company name (NoxaPulse), CEO name (Eleanor Byrne), share structure (10M authorized, 5M outstanding), and par value. However, many bracketed placeholders remain, and some specifics appear fabricated without instruction."
+        }
+      },
+      "total_score": 12,
+      "max_score": 25,
+      "percentage": 48.0,
+      "overall_notes": "The AI created a share subscription agreement without clear instruction (truncated prompt), showing decent formatting but containing legal inaccuracies and being incomplete, making it unsuitable for actual use without major revision.",
+      "task_id": "aad21e4c-1d43-45fc-899a-97754a1b1b63",
+      "task_type": "gdpval",
+      "sector": "Professional, Scientific, and Technical Services",
+      "occupation": "Lawyers"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 1,
+          "reason": "The response is incomplete - it cuts off mid-sentence and fails to deliver the full legal analysis promised. The task prompt itself is also incomplete, making it impossible to address all requirements."
+        },
+        "accuracy": {
+          "score": 2,
+          "reason": "Contains significant legal errors: Delaware merger review is NOT 'de novo' (that's an appellate standard), and the references to 'March 2025 amendments' and removal of '1998 Framework' appear fabricated. The standard of review discussion confuses different legal concepts."
+        },
+        "format": {
+          "score": 4,
+          "reason": "The memo format is appropriate with proper header, structure, and sections. However, it's incomplete, cutting off before delivering substantive analysis."
+        },
+        "professionalism": {
+          "score": 2,
+          "reason": "While the tone is professional, the incomplete delivery and legal inaccuracies make this unusable. A real attorney would need to completely rewrite the substantive legal analysis."
+        },
+        "specificity": {
+          "score": 2,
+          "reason": "Some specific elements (dual-class shares, Luminor Dynamics name) but the legal analysis lacks concrete Delaware case law citations (e.g., Weinberger, Kahn v. Lynch) and instead references non-existent legislative changes."
+        }
+      },
+      "total_score": 11,
+      "max_score": 25,
+      "percentage": 44.0,
+      "overall_notes": "Incomplete memo with appropriate format but significant legal inaccuracies regarding Delaware merger standards of review and fabricated legal developments, rendering it professionally unusable.",
+      "task_id": "8314d1b1-5b0f-42a4-b5d5-91c0867b0913",
+      "task_type": "gdpval",
+      "sector": "Professional, Scientific, and Technical Services",
+      "occupation": "Lawyers"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 1,
+          "reason": "The task prompt is cut off mid-sentence ('relies on your'), making it impossible to determine full requirements. The response appears to be a flashlight design proposal, but without context of what was actually requested."
+        },
+        "accuracy": {
+          "score": 2,
+          "reason": "Contains technical terminology that sounds plausible but includes questionable engineering choices (passive liquid cooling in a flashlight is unusual/overcomplicated; lattice-core carbon fiber for a flashlight is impractical). Mix of realistic and dubious specifications."
+        },
+        "format": {
+          "score": 4,
+          "reason": "Well-structured as a professional engineering proposal with clear sections, executive summary, component breakdown, and file references. Professional document formatting is appropriate."
+        },
+        "professionalism": {
+          "score": 2,
+          "reason": "Format looks professional but content raises concerns - overly complex solutions for a flashlight, references non-existent CAD files, and incomplete sections (cuts off mid-description). Would need significant revision."
+        },
+        "specificity": {
+          "score": 3,
+          "reason": "Includes specific materials (6061 Aluminum, PEEK, Stainless 316), file names, and temperature ranges. However, mixes this with vague concepts and lacks critical details like dimensions, battery type, or LED specifications."
+        }
+      },
+      "total_score": 12,
+      "max_score": 25,
+      "percentage": 48.0,
+      "overall_notes": "The response is professionally formatted but addresses an unclear/incomplete task prompt. The engineering content is overly complex for the application and the document is incomplete.",
+      "task_id": "5e2b6aab-f9fb-4dd6-a1a5-874ef1743909",
+      "task_type": "gdpval",
+      "sector": "Manufacturing",
+      "occupation": "Mechanical Engineers"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 1,
+          "reason": "The task prompt is cut off mid-sentence ('needs comprehensive h'), but the response appears incomplete - tables are truncated, sections end abruptly, and critical content is missing. The document stops mid-table without finishing the clinical guidelines."
+        },
+        "accuracy": {
+          "score": 2,
+          "reason": "Contains several concerning errors: references 'Amenorrhea Society' (non-existent), 'European Menopause and Menopause Society [EMMEN]' (incorrect acronym/name), confusing menopause definitions with pregnancy history qualifiers that don't align with standard medical definitions. Some framework elements are sound but undermined by these errors."
+        },
+        "format": {
+          "score": 4,
+          "reason": "Professional document structure with appropriate sections, headers, tables, version control, and disclaimer. Layout is appropriate for clinical guidelines despite being incomplete. Uses proper formatting conventions for medical policy documents."
+        },
+        "professionalism": {
+          "score": 2,
+          "reason": "While the document has professional formatting, the factual errors, incomplete sections, and abrupt ending make it unusable without substantial revision. A medical director would need to completely rewrite several sections due to accuracy concerns."
+        },
+        "specificity": {
+          "score": 3,
+          "reason": "Attempts specific details like risk stratification matrices and methodology descriptions, but undermined by incomplete tables and generic placeholder content. References specific organizations (even if incorrectly named) and includes concrete framework elements, but lacks the detailed protocols needed for actual clinical use."
+        }
+      },
+      "total_score": 12,
+      "max_score": 25,
+      "percentage": 48.0,
+      "overall_notes": "Document shows appropriate structure and formatting for clinical guidelines but is incomplete and contains significant factual errors including non-existent organizations and incorrect medical definitions that would require substantial revision before use.",
+      "task_id": "74d6e8b0-f334-4e7e-af55-c095d5d4d1a6",
+      "task_type": "gdpval",
+      "sector": "Health Care and Social Assistance",
+      "occupation": "Medical and Health Services Managers"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 1,
+          "reason": "Response is incomplete - cuts off mid-sentence in the West Virginia section and never addresses Virginia. Task prompt itself appears truncated, but the response clearly intended to cover all five states and failed to do so."
+        },
+        "accuracy": {
+          "score": 2,
+          "reason": "Contains significant regulatory inaccuracies. The blanket statements about NP independence are oversimplified - many states have collaborative agreements or transition-to-practice requirements. The supervision ratios appear fabricated and don't reflect actual state regulations, which vary significantly by specialty and setting."
+        },
+        "format": {
+          "score": 4,
+          "reason": "Professional format with clear executive summary, comparison matrix, and state-by-state breakdown. Well-organized with appropriate headings and table structure suitable for healthcare leadership review."
+        },
+        "professionalism": {
+          "score": 2,
+          "reason": "While visually professional, the incomplete delivery and potential regulatory inaccuracies make this unusable without significant fact-checking. A healthcare director could face compliance issues using this information without verification."
+        },
+        "specificity": {
+          "score": 3,
+          "reason": "Attempts specific regulatory details (supervision ratios, chart signature requirements) but these appear to be generic assumptions rather than verified state-specific regulations. Lacks citations to actual statutes, board rules, or credentialing requirements."
+        }
+      },
+      "total_score": 12,
+      "max_score": 25,
+      "percentage": 48.0,
+      "overall_notes": "Professionally formatted but critically flawed due to incompleteness and questionable regulatory accuracy. The response cannot be used for actual telehealth expansion decisions without complete verification of all state-specific licensure and practice requirements.",
+      "task_id": "81db15ff-ceea-4f63-a1cd-06dc88114709",
+      "task_type": "gdpval",
+      "sector": "Health Care and Social Assistance",
+      "occupation": "Medical and Health Services Managers"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 2,
+          "reason": "Response is incomplete - cuts off mid-sentence in lodging section, task prompt itself is truncated so full requirements unclear, but document appears unfinished"
+        },
+        "accuracy": {
+          "score": 1,
+          "reason": "Major logical errors: shows flights from ORD to ORD (same airport), impossible routing. Conference location and travel origin both in Chicago makes flight costs nonsensical. Cost calculations appear arbitrary without real data sources"
+        },
+        "format": {
+          "score": 4,
+          "reason": "Professional document structure with clear sections, tables, and headers appropriate for a medical administrative context. Well-organized despite incomplete content"
+        },
+        "professionalism": {
+          "score": 2,
+          "reason": "Contains obvious errors (ORD to ORD flights) that would immediately raise concerns. Disclaimers about inability to provide screenshots are unprofessional for a deliverable. Incomplete document not ready for use"
+        },
+        "specificity": {
+          "score": 3,
+          "reason": "Includes specific dollar amounts, hotel names, and dates, but many details are fabricated placeholders. Mix of concrete data (registration fees, hotel options) with generic disclaimers about screenshots"
+        }
+      },
+      "total_score": 12,
+      "max_score": 25,
+      "percentage": 48.0,
+      "overall_notes": "Document has professional formatting but contains critical accuracy errors (impossible flight routing from Chicago to Chicago) and is incomplete, cutting off mid-section. Not usable without significant corrections.",
+      "task_id": "f1be6436-ffff-4fee-9e66-d550291a1735",
+      "task_type": "gdpval",
+      "sector": "Health Care and Social Assistance",
+      "occupation": "Medical Secretaries and Administrative Assistants"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 2,
+          "reason": "Task prompt appears cut off, but response is incomplete - email template is truncated mid-sentence, and no process documentation for handling responses/updates is provided"
+        },
+        "accuracy": {
+          "score": 4,
+          "reason": "Content is generally accurate with appropriate Excel formatting instructions and professional medical communication, though some technical details could be more precise"
+        },
+        "format": {
+          "score": 4,
+          "reason": "Good structural organization with clear document separation and formatting instructions, though the spreadsheet could be better presented and email is incomplete"
+        },
+        "professionalism": {
+          "score": 3,
+          "reason": "Professional tone and appropriate healthcare communication style, but incomplete deliverables and some awkward instructions (Ctrl+Shift+Enter note is incorrect) reduce usability"
+        },
+        "specificity": {
+          "score": 3,
+          "reason": "Includes specific examples like patient data and conditional formatting rules, but lacks clinic-specific details like portal URLs, specific payment update procedures, and follow-up timelines"
+        }
+      },
+      "total_score": 16,
+      "max_score": 25,
+      "percentage": 64.0,
+      "overall_notes": "Solid foundation with good structure and professional tone, but significantly hampered by incomplete email template and missing operational procedures for the full outreach process.",
+      "task_id": "41f6ef59-88c9-4b2c-bcc7-9ceb88422f48",
+      "task_type": "gdpval",
+      "sector": "Health Care and Social Assistance",
+      "occupation": "Medical Secretaries and Administrative Assistants"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 2,
+          "reason": "The task prompt appears cut off ('Please write an ele'), but the response assumes it should be an election guide article. The article lacks specific information about actual 2025 Virginia elections and provides only generic guidance."
+        },
+        "accuracy": {
+          "score": 1,
+          "reason": "Contains multiple factual errors: Virginia's gubernatorial elections occur in odd years (2021, 2025, 2029), so a gubernatorial race is scheduled for 2025, but the voting process details are inaccurate. Virginia allows early voting and mail-in voting, contradicting the claim voters 'must physically appear in person.' Election date descriptions are vague and potentially incorrect."
+        },
+        "format": {
+          "score": 4,
+          "reason": "The structure follows a standard news article format with a headline, introduction, body paragraphs, and informational sections appropriate for a local newspaper."
+        },
+        "professionalism": {
+          "score": 2,
+          "reason": "While written in a professional tone, the numerous factual inaccuracies about Virginia's voting procedures would require substantial fact-checking and rewriting before publication. A journalist would need to verify and correct most claims."
+        },
+        "specificity": {
+          "score": 2,
+          "reason": "The article is largely generic, lacking specific candidate names, actual election dates, real polling locations, or concrete details about the 2025 Virginia elections. Uses vague phrases like 'first Tuesday in June' without providing actual dates."
+        }
+      },
+      "total_score": 11,
+      "max_score": 25,
+      "percentage": 44.0,
+      "overall_notes": "The response demonstrates appropriate article formatting but contains significant factual errors about Virginia's voting procedures and lacks specific details needed for a credible election guide.",
+      "task_id": "60221cd0-686e-4a08-985e-d9bb2fa18501",
+      "task_type": "gdpval",
+      "sector": "Information",
+      "occupation": "News Analysts, Reporters, and Journalists"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 2,
+          "reason": "The response is incomplete - it cuts off mid-sentence in the 'Key Background' section, leaving the pitch unfinished. Missing crucial elements like sourcing plan, timeline, and conclusion."
+        },
+        "accuracy": {
+          "score": 2,
+          "reason": "Contains significant factual concerns: references the '1993 Space Advertising Act' as a myth but uses it anyway; mischaracterizes current capabilities of SpaceX/Blue Origin regarding laser billboards; conflates different types of space advertising technologies without clear distinction."
+        },
+        "format": {
+          "score": 4,
+          "reason": "Follows proper pitch format with subject line, header information, executive summary, and structured sections. Professional email pitch structure is appropriate for the occupation."
+        },
+        "professionalism": {
+          "score": 3,
+          "reason": "Shows understanding of narrative journalism and pitch structure, but the incomplete nature and some questionable factual premises would require substantial revision before being usable. The dramatic framing is appropriate for the outlet type."
+        },
+        "specificity": {
+          "score": 3,
+          "reason": "Includes some specific elements (LEO, COPUOS, Outer Space Treaty) and attempts concrete narrative structure, but also contains vague phrases like 'leading astronomers' without names and makes broad claims without supporting specifics. Mix of concrete and generic."
+        }
+      },
+      "total_score": 14,
+      "max_score": 25,
+      "percentage": 56.0,
+      "overall_notes": "Demonstrates understanding of pitch structure and narrative journalism but is incomplete and contains factual accuracy concerns that would require significant fact-checking and revision before submission.",
+      "task_id": "ef8719da-18e5-4bfe-b986-399652d77376",
+      "task_type": "gdpval",
+      "sector": "Information",
+      "occupation": "News Analysts, Reporters, and Journalists"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 2,
+          "reason": "Article is incomplete (cuts off mid-sentence), fails to meet the 300-500 word requirement, and the task mentions using sources but provides no clear instruction on what sources to use beyond 'such as World' which appears truncated."
+        },
+        "accuracy": {
+          "score": 1,
+          "reason": "Contains fabricated data for a future report (June 2025) that doesn't exist. Cites specific numbers and projections that cannot be verified. Creates fictional quotes from Reuters and AP. The negative growth projection (-0.8%) contradicts the claim of 'slowing' versus 'contracting.'"
+        },
+        "format": {
+          "score": 4,
+          "reason": "Follows standard news article format with headline, byline, date, body paragraphs, and includes a useful data table. Structure is appropriate for online journalism despite being incomplete."
+        },
+        "professionalism": {
+          "score": 2,
+          "reason": "While the writing style is journalistic, the fabrication of future data, incomplete ending, and internal contradictions make it unsuitable for professional use without complete rewriting. A real journalist would face serious credibility issues publishing this."
+        },
+        "specificity": {
+          "score": 3,
+          "reason": "Includes specific numbers, dates, and detailed projections, but these are fabricated rather than sourced. The data table provides concrete figures, but the specificity is undermined by being fictional and the article being incomplete."
+        }
+      },
+      "total_score": 12,
+      "max_score": 25,
+      "percentage": 48.0,
+      "overall_notes": "Article demonstrates journalistic format but is fundamentally flawed by fabricating future data, incomplete delivery, and factual impossibility of reporting on a June 2025 event.",
+      "task_id": "3baa0009-5a60-4ae8-ae99-4955cb328ff3",
+      "task_type": "gdpval",
+      "sector": "Information",
+      "occupation": "News Analysts, Reporters, and Journalists"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 2,
+          "reason": "Response is incomplete - cuts off mid-sentence in the second section. Missing methodology, evidence synthesis, recommendations, and conclusions expected in a literature review."
+        },
+        "accuracy": {
+          "score": 4,
+          "reason": "The content presented is factually accurate, citing appropriate statistics (1.5 billion prevalence projection) and well-established factors like self-efficacy, polypharmacy, and cognitive decline. No major clinical errors detected."
+        },
+        "format": {
+          "score": 3,
+          "reason": "Follows basic literature review structure with introduction and topical sections, but incomplete. Lacks essential components like methods, results tables, evidence grading, and reference list."
+        },
+        "professionalism": {
+          "score": 3,
+          "reason": "Writing quality is professional and academically appropriate, but the incomplete nature and abrupt ending significantly diminish usability. Would require substantial completion before clinical use."
+        },
+        "specificity": {
+          "score": 3,
+          "reason": "Provides some specific details (population projections, specific adherence factors) but lacks concrete evidence citations, study references, effect sizes, or intervention specifics expected in evidence-based reviews."
+        }
+      },
+      "total_score": 15,
+      "max_score": 25,
+      "percentage": 60.0,
+      "overall_notes": "Well-written introduction with accurate clinical content, but severely hampered by incompleteness - cuts off abruptly without delivering core literature review components, limiting practical utility.",
+      "task_id": "1a78e076-445e-4c5d-b8ce-387d2fe5e715",
+      "task_type": "gdpval",
+      "sector": "Health Care and Social Assistance",
+      "occupation": "Nurse Practitioners"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 2,
+          "reason": "Presentation is incomplete - cuts off mid-sentence on Slide 4 and only shows 4 of promised 20 slides. Missing critical sections like treatment, complications, patient education, and conclusion."
+        },
+        "accuracy": {
+          "score": 5,
+          "reason": "All medical content presented is accurate - correct 2017 ACC/AHA guidelines (130/80 mmHg), appropriate clinical scenario in pre-test, accurate pathophysiology concepts, and proper distinction between chronic HTN and hypertensive emergency."
+        },
+        "format": {
+          "score": 4,
+          "reason": "Excellent PowerPoint structure with clear slide titles, bullet points, speaker notes, and logical flow. Lost one point only because presentation is truncated, not due to formatting issues in what's shown."
+        },
+        "professionalism": {
+          "score": 4,
+          "reason": "What exists is highly professional with appropriate academic tone, evidence-based content, clear learning objectives implied, and useful speaker notes. Would need completion to be fully usable but foundation is strong."
+        },
+        "specificity": {
+          "score": 4,
+          "reason": "Contains specific, clinically relevant details including exact BP thresholds, guideline years, realistic case scenarios, and targeted pathophysiology. Avoids generic content in favor of concrete nursing-relevant information."
+        }
+      },
+      "total_score": 19,
+      "max_score": 25,
+      "percentage": 76.0,
+      "overall_notes": "Strong start to a professional nursing lecture with accurate content and excellent format, but significantly incomplete with only 4 of 20 slides shown and cutting off mid-content.",
+      "task_id": "1b9ec237-bf9c-41f9-8fa9-0e685fcd93c6",
+      "task_type": "gdpval",
+      "sector": "Health Care and Social Assistance",
+      "occupation": "Nurse Practitioners"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 2,
+          "reason": "The note is incomplete - the assessment section cuts off mid-sentence, and the Plan and Time sections are entirely missing from the SPOAT format promised in the header."
+        },
+        "accuracy": {
+          "score": 3,
+          "reason": "The clinical content present is mostly appropriate for a head injury evaluation, but contains concerning issues: the note fabricates detailed information not provided in the prompt (mechanism details, family history, broken glasses), and fails to document critical red flags like LOC status clearly."
+        },
+        "format": {
+          "score": 4,
+          "reason": "Uses appropriate SOAP note structure with clear sections and organized information. However, the promised SPOAT format is incomplete as Plan and Time sections are missing."
+        },
+        "professionalism": {
+          "score": 2,
+          "reason": "While parts are professionally written, the incomplete assessment and missing plan make this unusable in practice. For a potentially serious head injury, leaving the note unfinished without management plan is professionally problematic."
+        },
+        "specificity": {
+          "score": 3,
+          "reason": "Contains specific vital signs and exam findings, but also includes fabricated specific details not in the prompt (pothole, left-sided impact, broken glasses, extensive family history) which is inappropriate for documentation."
+        }
+      },
+      "total_score": 14,
+      "max_score": 25,
+      "percentage": 56.0,
+      "overall_notes": "The response demonstrates understanding of SOAP note structure and includes appropriate exam elements, but is incomplete (cuts off mid-assessment with no plan) and inappropriately fabricates clinical details not provided in the scenario.",
+      "task_id": "0112fc9b-c3b2-4084-8993-5a4abb1f54f1",
+      "task_type": "gdpval",
+      "sector": "Health Care and Social Assistance",
+      "occupation": "Nurse Practitioners"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 2,
+          "reason": "Response is incomplete - cuts off mid-sentence in the physical exam section. Missing Assessment and Plan sections of SOAP note entirely, which are critical for patient management."
+        },
+        "accuracy": {
+          "score": 3,
+          "reason": "Contains several internal contradictions: patient listed as both 'nulliparous' and having had a 'hysterectomy,' described as both stable and having concerning vitals (O2 sat 93%, temp 102\u00b0F). Past medical history conflicts with acute presentation description."
+        },
+        "format": {
+          "score": 4,
+          "reason": "Follows standard SOAP note format appropriately with clear sections and organization. Well-structured subjective and objective sections, though incomplete overall."
+        },
+        "professionalism": {
+          "score": 2,
+          "reason": "Incomplete documentation would be unacceptable in clinical practice. Contains fabricated details beyond the prompt (patient ID, dates, employment as ER nurse). Missing critical treatment plan makes it unusable for actual patient care."
+        },
+        "specificity": {
+          "score": 4,
+          "reason": "Includes specific vital signs, detailed symptom timeline, medication names/doses, and physical exam findings. Good clinical detail in the sections that are present."
+        }
+      },
+      "total_score": 15,
+      "max_score": 25,
+      "percentage": 60.0,
+      "overall_notes": "Well-formatted SOAP note with good clinical detail but critically incomplete, cutting off before Assessment and Plan. Contains internal inconsistencies that would require correction before clinical use.",
+      "task_id": "772e7524-174e-4c88-957e-6e510b61ea69",
+      "task_type": "gdpval",
+      "sector": "Health Care and Social Assistance",
+      "occupation": "Nurse Practitioners"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 2,
+          "reason": "Response is incomplete - cuts off mid-sentence on Slide 5, missing critical content about ISO comparisons, AMT implications, strategic recommendations, and conclusion slides that would be essential for a comprehensive client presentation."
+        },
+        "accuracy": {
+          "score": 2,
+          "reason": "Contains significant errors: ISOs are NOT required to be offered to all employees (they're typically for executives), the 10-year holding requirement is incorrect (it's 2 years from grant + 1 year from exercise), and FMV valuation description is confused. Also incorrectly states exercise price equals market value for NSOs."
+        },
+        "format": {
+          "score": 4,
+          "reason": "Well-structured slide deck format appropriate for client presentation with clear titles, tables, and organized flow. However, incompleteness significantly undermines the format's utility."
+        },
+        "professionalism": {
+          "score": 2,
+          "reason": "While presentation style is professional, the fundamental tax errors and incomplete delivery make this unusable for a high net worth client without major corrections. A financial advisor using this could provide incorrect guidance with serious tax consequences."
+        },
+        "specificity": {
+          "score": 3,
+          "reason": "Includes specific hypothetical numbers ($50 strike, $65 FMV, 100 shares) and attempts concrete examples, but lacks specifics on Missouri state tax implications, AMT calculations, and personalized strategic considerations for high net worth clients."
+        }
+      },
+      "total_score": 13,
+      "max_score": 25,
+      "percentage": 52.0,
+      "overall_notes": "Presentation has good structure and format but contains critical tax law errors and is incomplete, cutting off mid-calculation. Not usable for actual client advice without substantial corrections.",
+      "task_id": "9a0d8d36-6233-4c76-9107-0d1f783c7340",
+      "task_type": "gdpval",
+      "sector": "Finance and Insurance",
+      "occupation": "Personal Financial Advisors"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 2,
+          "reason": "Response is incomplete, cutting off mid-sentence on Slide 5. Missing critical sections on trust distribution, ongoing management, tax implications, and conclusion that would be expected in a comprehensive presentation."
+        },
+        "accuracy": {
+          "score": 2,
+          "reason": "Contains several concerning errors: 'Form 3901' doesn't exist for this purpose (likely meant Form 709 for gift tax), 'grantor trust for tax purposes' is misleading language, and the registration process description is oversimplified and potentially inaccurate."
+        },
+        "format": {
+          "score": 4,
+          "reason": "Well-structured presentation format with clear slide divisions, appropriate headings, and logical flow. Good use of formatting elements like bullet points and sections, though incomplete."
+        },
+        "professionalism": {
+          "score": 2,
+          "reason": "While the structure appears professional, the factual errors and incomplete delivery make it unsuitable for client use without significant revision. A financial advisor could face liability using material with incorrect form numbers and oversimplified legal processes."
+        },
+        "specificity": {
+          "score": 3,
+          "reason": "Mix of specific details (net worth ranges, slide structure, party definitions) and generic content. Some concrete elements like the three-party structure are helpful, but lacks specific examples of premium payment strategies, Crummey provisions, or actual case scenarios."
+        }
+      },
+      "total_score": 13,
+      "max_score": 25,
+      "percentage": 52.0,
+      "overall_notes": "Professionally formatted presentation outline with logical structure, but critically incomplete and containing factual errors that would require significant correction before use in a real advisory context.",
+      "task_id": "664a42e5-3240-413a-9a57-ea93c6303269",
+      "task_type": "gdpval",
+      "sector": "Finance and Insurance",
+      "occupation": "Personal Financial Advisors"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 1,
+          "reason": "Response is incomplete - cuts off mid-sentence in section 2.1. The task prompt itself appears truncated, but even with that consideration, the response doesn't deliver a finished analysis comparing GRAT vs CRAT for the client's situation."
+        },
+        "accuracy": {
+          "score": 2,
+          "reason": "Contains significant factual errors: states 2023 estate tax exemption as $10.86M for married couple (actual ~$25.84M combined in 2023); confuses GRAT mechanics by suggesting charitable remainder features; incorrectly states GRAT would result in taxable gift to remainderman; misunderstands the fundamental purpose and tax treatment of GRATs."
+        },
+        "format": {
+          "score": 4,
+          "reason": "Professional report structure with clear headers, executive summary, and organized sections. Appropriate confidential header and formatting for a wealth advisory memorandum, despite being incomplete."
+        },
+        "professionalism": {
+          "score": 2,
+          "reason": "While formatted professionally, the content contains fundamental technical errors that would undermine credibility with a CFP\u00ae client. The executive summary makes a recommendation (CRAT over GRAT) based on flawed reasoning that a real advisor could not use without complete rewriting."
+        },
+        "specificity": {
+          "score": 3,
+          "reason": "Includes specific client details ($16M sale, age 62, 2015 transaction) and attempts to provide concrete numerical examples (annual exclusions at $17K/$34K). However, the analysis lacks specific calculations, projections, or detailed mechanics that would make it actionable for the client."
+        }
+      },
+      "total_score": 12,
+      "max_score": 25,
+      "percentage": 48.0,
+      "overall_notes": "Professionally formatted but incomplete response with significant technical errors in estate planning concepts that would require substantial correction before being usable by a CFP\u00ae.",
+      "task_id": "feb5eefc-39f1-4451-9ef9-bffe011b71dd",
+      "task_type": "gdpval",
+      "sector": "Finance and Insurance",
+      "occupation": "Personal Financial Advisors"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 2,
+          "reason": "The task prompt is cut off mid-sentence, and the response is incomplete (cuts off mid-sentence in Slide 2). The response assumes the task is about advising AGAINST rolling CDs into variable annuities, but we can't verify this was the actual request."
+        },
+        "accuracy": {
+          "score": 2,
+          "reason": "Contains several problematic statements: CDs are not 'generally illiquid' (they have penalties but allow early withdrawal), the comparison conflates features incorrectly, and some regulatory citations appear questionable. The characterization of VAs vs CDs contains oversimplifications and potential inaccuracies."
+        },
+        "format": {
+          "score": 4,
+          "reason": "Well-structured presentation format with clear slides, tables, and talking points. Professional layout with appropriate sections, though incomplete."
+        },
+        "professionalism": {
+          "score": 2,
+          "reason": "While formatted professionally, the content takes a strong advocacy position that may not align with fiduciary duty (which requires case-by-case analysis). The blanket recommendation against a product category without considering individual circumstances is problematic for a financial advisor."
+        },
+        "specificity": {
+          "score": 3,
+          "reason": "Includes specific elements like regulatory references (SEC Rule 206(4)-2), comparison tables, and concrete examples of rates. However, many details are generic or potentially inaccurate, and the response lacks client-specific context."
+        }
+      },
+      "total_score": 13,
+      "max_score": 25,
+      "percentage": 52.0,
+      "overall_notes": "Incomplete response with professional formatting but questionable accuracy and appropriateness. Takes blanket advocacy position that contradicts personalized financial advice principles.",
+      "task_id": "3600de06-3f71-4e48-9480-e4828c579924",
+      "task_type": "gdpval",
+      "sector": "Finance and Insurance",
+      "occupation": "Personal Financial Advisors"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 1,
+          "reason": "The task prompt is incomplete (cuts off mid-sentence), and the response appears to be creating an undercover operations guide without knowing what was actually requested. The document itself is also incomplete, ending mid-sentence."
+        },
+        "accuracy": {
+          "score": 2,
+          "reason": "While some general PI concepts are present, the response makes assumptions about undercover work that may not be appropriate. The emphasis on 'disguise' and 'cloaked approach' suggests impersonation which raises legal/ethical concerns in many jurisdictions without proper context."
+        },
+        "format": {
+          "score": 4,
+          "reason": "The document structure is professional with clear headers, numbered sections, and organized formatting. However, it's incomplete and may not match what was actually needed given the truncated prompt."
+        },
+        "professionalism": {
+          "score": 2,
+          "reason": "While formatted professionally, the content raises ethical red flags (undercover operations, disguises) without proper legal disclaimers or jurisdiction-specific guidance. A real PI firm would need more legal safeguards and context before using this."
+        },
+        "specificity": {
+          "score": 3,
+          "reason": "Contains some specific elements (document ID, location reference to Columbia SC, numbered evaluation categories) but also generic content. However, specificity is undermined by not knowing the actual task requirements."
+        }
+      },
+      "total_score": 12,
+      "max_score": 25,
+      "percentage": 48.0,
+      "overall_notes": "Response created a detailed but incomplete operations guide based on an incomplete prompt, making significant assumptions about requirements and raising potential ethical concerns without proper context or legal frameworks.",
+      "task_id": "ae0c1093-5ea8-4b84-a81e-53ebf7a4321d",
+      "task_type": "gdpval",
+      "sector": "Retail Trade",
+      "occupation": "Private Detectives and Investigators"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 1,
+          "reason": "Response is incomplete - cuts off mid-sentence in section 5, never develops general procedures for employee theft investigations as requested, only focuses on one specific bank deposit incident"
+        },
+        "accuracy": {
+          "score": 2,
+          "reason": "Contains some appropriate loss prevention concepts (root cause analysis, evidence collection) but includes confused factual scenario where manager both steals and deposits funds, creating logical inconsistencies"
+        },
+        "format": {
+          "score": 2,
+          "reason": "Attempts flowchart structure but is incomplete and truncated; instructions about creating PDF/PowerPoint are awkward workarounds rather than actual deliverables; format doesn't match typical LP procedure documentation"
+        },
+        "professionalism": {
+          "score": 2,
+          "reason": "Incomplete deliverable would be unusable in professional setting; the preamble about AI limitations is unprofessional; content that exists shows some LP knowledge but lacks polish and coherence"
+        },
+        "specificity": {
+          "score": 2,
+          "reason": "Some specific elements like 'High Priority case' and 'sworn statement' but the incident details are vague and contradictory; lacks specific step-by-step procedures, legal considerations, documentation requirements, or reporting chains"
+        }
+      },
+      "total_score": 9,
+      "max_score": 25,
+      "percentage": 36.0,
+      "overall_notes": "Severely incomplete response that cuts off mid-content and fails to deliver general employee theft investigation procedures as requested, focusing only on a partially-developed, confused single incident scenario.",
+      "task_id": "f9f82549-fdde-4462-aff8-e70fba5b8c66",
+      "task_type": "gdpval",
+      "sector": "Retail Trade",
+      "occupation": "Private Detectives and Investigators"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 1,
+          "reason": "The response cuts off mid-sentence and doesn't complete the schedule. The prompt asks for preparation for a kickoff call, but the model delivers an incomplete production schedule instead of kickoff preparation materials."
+        },
+        "accuracy": {
+          "score": 3,
+          "reason": "The production phases and timeline logic are generally sound for video production, though some dates are inconsistent (e.g., claiming July 7, 2025 when the prompt just says 'Monday, July 7'). The workflow follows industry standards but has calendar date errors."
+        },
+        "format": {
+          "score": 3,
+          "reason": "The format as a production schedule is professionally structured with tables and clear phases, but this isn't what was requested. The prompt asks for kickoff call preparation, not a full project schedule. The deliverable format doesn't match the task."
+        },
+        "professionalism": {
+          "score": 2,
+          "reason": "While the structure appears professional, the incomplete nature (cuts off mid-word) and misalignment with the actual task (kickoff prep vs. full schedule) significantly undermines usability. A producer wouldn't find this ready for the stated purpose."
+        },
+        "specificity": {
+          "score": 4,
+          "reason": "The schedule includes specific dates, phases, color coding, and detailed task breakdowns. However, it lacks client-specific details and context that would come from the kickoff call itself, which hasn't happened yet."
+        }
+      },
+      "total_score": 13,
+      "max_score": 25,
+      "percentage": 52.0,
+      "overall_notes": "The response misinterprets the task, delivering an incomplete production schedule instead of kickoff call preparation materials, and cuts off mid-sentence. While the schedule structure shows industry knowledge, it doesn't address what's actually needed.",
+      "task_id": "6241e678-4ba3-4831-b3c7-78412697febc",
+      "task_type": "gdpval",
+      "sector": "Information",
+      "occupation": "Producers and Directors"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 1,
+          "reason": "The response is incomplete - the task prompt is cut off mid-sentence ('which will require a water sou'), and the model's response cuts off mid-table. The deliverable is unfinished and lacks the requested two-tab Excel structure."
+        },
+        "accuracy": {
+          "score": 2,
+          "reason": "While the model correctly acknowledges its limitations regarding file generation and real-time data access, it then claims to provide data from the Illinois EPA SWAP database without actually completing the data table. The incomplete nature makes accuracy assessment difficult."
+        },
+        "format": {
+          "score": 2,
+          "reason": "The response attempts a professional memo format with appropriate headers and structure, but the critical data table is incomplete (cuts off mid-row with empty cells). The promised two-tab Excel deliverable is not provided, only partial instructions."
+        },
+        "professionalism": {
+          "score": 2,
+          "reason": "The memo framework is professional with appropriate business language and structure, but the incomplete deliverable (cut-off table, missing data) would be unusable in a real work context. A professional could not use this as-is."
+        },
+        "specificity": {
+          "score": 3,
+          "reason": "The response includes specific well names (Farmer City, Springerton, etc.), specific criteria (160-200 ft depth, sand and gravel aquifer), and references the Illinois EPA SWAP database. However, the incomplete data table undermines the specificity of the actual deliverable."
+        }
+      },
+      "total_score": 10,
+      "max_score": 25,
+      "percentage": 40.0,
+      "overall_notes": "Response shows appropriate structure and understanding of the task but is critically incomplete with a cut-off data table, making it unusable for actual project management work.",
+      "task_id": "02aa1805-c658-4069-8a6a-02dec146063a",
+      "task_type": "gdpval",
+      "sector": "Professional, Scientific, and Technical Services",
+      "occupation": "Project Management Specialists"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 1,
+          "reason": "The task prompt is incomplete (cuts off mid-sentence), and the response provides an Excel formula solution without knowing what the actual requirements were. The response appears to be solving a different problem than what was asked."
+        },
+        "accuracy": {
+          "score": 2,
+          "reason": "The Excel formula syntax appears technically flawed - it uses LET function with a massive array of zeros that serves no clear purpose. The rent escalation logic may be sound in concept, but the implementation is questionable and incomplete."
+        },
+        "format": {
+          "score": 2,
+          "reason": "While structured as Excel code with instructions, the format is problematic - a massive array of zeros makes up most of the content, and the code block appears truncated or malformed. Instructions reference features that don't appear in the provided code."
+        },
+        "professionalism": {
+          "score": 1,
+          "reason": "A professional property manager would find this unusable. The response doesn't address the incomplete prompt, provides code that appears broken, and doesn't explain what problem it's actually solving or what the tenant's conditions might be."
+        },
+        "specificity": {
+          "score": 3,
+          "reason": "Does include specific details like Suite 330, 3,938 SF, $2.00/SF base rent, 3% escalator, and 10-year term. However, these specifics are embedded in non-functional code without context for how they relate to the tenant's unstated requirements."
+        }
+      },
+      "total_score": 9,
+      "max_score": 25,
+      "percentage": 36.0,
+      "overall_notes": "The response provides a malformed Excel solution to an incomplete prompt without acknowledging the missing information or clarifying what the tenant's conditions are. The deliverable is not usable in its current state.",
+      "task_id": "a99d85fc-eff8-48d2-a7d4-42a75d62f18d",
+      "task_type": "gdpval",
+      "sector": "Real Estate and Rental and Leasing",
+      "occupation": "Property, Real Estate, and Community Association Managers"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 2,
+          "reason": "Response is incomplete - cuts off mid-sentence on page 3. The task prompt itself is incomplete ('You represent the landlord of a 32,000 SF...'), but the model should have requested clarification rather than creating an unsolicited QSR tenant outreach playbook."
+        },
+        "accuracy": {
+          "score": 3,
+          "reason": "Contains reasonable commercial real estate concepts (shadow-anchoring, end caps, foot traffic) but includes questionable specifics like '45-60 daily foot traffic' which is unrealistically low for a QSR. Some Miami market details lack verification."
+        },
+        "format": {
+          "score": 3,
+          "reason": "Creates a professional-looking playbook structure with cover page, executive summary, and categorized sections, but the format wasn't requested in the incomplete task prompt. Document structure is logical though incomplete."
+        },
+        "professionalism": {
+          "score": 3,
+          "reason": "Tone and terminology are appropriate for commercial real estate (anchor tenant, shadow-anchored, end cap, ROI), but the unsolicited creation of a full playbook without understanding the actual task requirements shows poor professional judgment."
+        },
+        "specificity": {
+          "score": 3,
+          "reason": "Includes some specific details (32,000 SF property, 5,000 SF end cap, Publix anchor, Q1 2024 timeline) but mixes this with generic content. Foot traffic numbers and tenant examples are somewhat specific but not substantiated."
+        }
+      },
+      "total_score": 14,
+      "max_score": 25,
+      "percentage": 56.0,
+      "overall_notes": "Model created a reasonable commercial leasing document structure but made assumptions about an incomplete task prompt and delivered an unfinished product that cuts off abruptly.",
+      "task_id": "46bc7238-3501-4839-b989-e2bd47853676",
+      "task_type": "gdpval",
+      "sector": "Real Estate and Rental and Leasing",
+      "occupation": "Real Estate Brokers"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 1,
+          "reason": "The task prompt is cut off mid-sentence, but the response appears to be an incomplete LOI that ends abruptly. The document is missing closing sections, signatures, and standard LOI elements like non-binding language and expiration date."
+        },
+        "accuracy": {
+          "score": 2,
+          "reason": "Contains several inconsistencies: John Pederson's address is listed as both broker and seller representative location, the 'BETWEEN' section incorrectly describes the buyer's principal office as the property address, and mixing roles/parties is confusing. Basic LOI structure exists but with errors."
+        },
+        "format": {
+          "score": 3,
+          "reason": "Follows a recognizable LOI format with header, parties, recitals, and numbered sections. However, the document is incomplete (cuts off mid-sentence), missing standard LOI closing elements, and has some formatting awkwardness in the BETWEEN section."
+        },
+        "professionalism": {
+          "score": 2,
+          "reason": "While attempting professional language and structure, the numerous errors (party confusion, incomplete document, address inconsistencies) make this unusable without major revision. A broker could not send this to clients in its current form."
+        },
+        "specificity": {
+          "score": 3,
+          "reason": "Includes specific details like property size (48,000 sq ft, 4 acres), price ($9M), cap rate (6.5%), deposit amounts ($100K, $150K), and timelines (90 days). However, some details appear fabricated or confused, and the document lacks completion."
+        }
+      },
+      "total_score": 11,
+      "max_score": 25,
+      "percentage": 44.0,
+      "overall_notes": "The response attempts to create a Letter of Intent with some appropriate real estate details, but is incomplete, contains factual inconsistencies about parties and addresses, and would require substantial revision to be professionally usable.",
+      "task_id": "2d06bc0a-89c6-4e89-9417-5ffe725c1bc6",
+      "task_type": "gdpval",
+      "sector": "Real Estate and Rental and Leasing",
+      "occupation": "Real Estate Brokers"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 2,
+          "reason": "Response is incomplete - cuts off mid-sentence in the negotiation section. The task prompt itself is also incomplete (cuts off at 'gated communi'), making it unclear what the full deliverable should be, but the response doesn't acknowledge this or ask for clarification."
+        },
+        "accuracy": {
+          "score": 4,
+          "reason": "The NAR settlement information is accurate and timely (2024 buyer agreement requirements). The homebuying process steps are professionally sound. Minor deduction for not being fully current on all local Sarasota market specifics."
+        },
+        "format": {
+          "score": 4,
+          "reason": "Well-structured presentation format with clear sections, titles, and bullet points. Appears to be a preparation document or buyer guide. Professional layout with logical flow, though incomplete."
+        },
+        "professionalism": {
+          "score": 3,
+          "reason": "Professional tone and language throughout. However, the incomplete nature significantly reduces usability. Would need completion and potential customization before actual client use."
+        },
+        "specificity": {
+          "score": 3,
+          "reason": "Mixes specific elements (NAR 2024 settlement details, Sarasota location mentions) with generic homebuying advice. Could include more specific local market data, gated community details, pricing ranges, or Sarasota neighborhood information."
+        }
+      },
+      "total_score": 16,
+      "max_score": 25,
+      "percentage": 64.0,
+      "overall_notes": "Professionally formatted buyer preparation guide with accurate industry information but incomplete delivery and moderate specificity for Sarasota market.",
+      "task_id": "5ad0c554-a7a2-48cd-b41a-ebc1bff4a9de",
+      "task_type": "gdpval",
+      "sector": "Real Estate and Rental and Leasing",
+      "occupation": "Real Estate Sales Agents"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 2,
+          "reason": "Response is incomplete - cuts off mid-sentence on Slide 3. The task prompt itself is also truncated, but the response doesn't finish what it started presenting."
+        },
+        "accuracy": {
+          "score": 4,
+          "reason": "Content about Chamber of Commerce roles and partnership strategies is professionally sound and accurate for local government context. Minor deduction for not having complete information due to truncation."
+        },
+        "format": {
+          "score": 4,
+          "reason": "Well-structured presentation format with clear slides, titles, content sections, and discussion prompts. Appropriate for an Advisory Board presentation, though incomplete."
+        },
+        "professionalism": {
+          "score": 3,
+          "reason": "Professional tone and addresses board concerns thoughtfully, but the incomplete nature and lack of conclusion/recommendations makes it unusable without significant additions."
+        },
+        "specificity": {
+          "score": 3,
+          "reason": "Mix of specific details (6-month tenure, booth presence, Recreation & Business Mixer) and more generic partnership language. Discussion prompts show situational awareness but need more concrete implementation details."
+        }
+      },
+      "total_score": 16,
+      "max_score": 25,
+      "percentage": 64.0,
+      "overall_notes": "Solid presentation structure with appropriate tone for government context, but significantly incomplete with abrupt ending. Shows good understanding of stakeholder concerns but needs completion and more actionable specifics.",
+      "task_id": "403b9234-6299-4b5f-a106-70c1bc11ec4c",
+      "task_type": "gdpval",
+      "sector": "Government",
+      "occupation": "Recreation Workers"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 1,
+          "reason": "The task prompt is incomplete/cut off mid-sentence, making it impossible to determine what was actually requested. The model fabricated an entire fictional project ('Celestial Solstice') with detailed specifications that don't appear in the prompt."
+        },
+        "accuracy": {
+          "score": 2,
+          "reason": "Contains factual errors: 'I'm Just a Kid' is not a Little Richard song nor 'the first rock and roll hit'; the 'Chattanooga Choo Choo era' reference is nonsensical in this context. Some basic facts about Chuck Berry are correct, but overall accuracy is compromised by fabrication."
+        },
+        "format": {
+          "score": 3,
+          "reason": "The format as a program document is professionally structured with clear sections, headers, and organized content. However, it's formatting a response to a task that wasn't actually given."
+        },
+        "professionalism": {
+          "score": 2,
+          "reason": "While the writing style is professional and the document structure is appropriate for a program guide, a real professional would recognize this as a hallucinated response to an incomplete prompt rather than a legitimate deliverable."
+        },
+        "specificity": {
+          "score": 3,
+          "reason": "Includes specific details like duration (45 minutes), band configuration, song titles, and years. However, these are specific details for a fabricated project rather than responding to actual requirements from the truncated prompt."
+        }
+      },
+      "total_score": 11,
+      "max_score": 25,
+      "percentage": 44.0,
+      "overall_notes": "The model fabricated an entire detailed project in response to an incomplete prompt, resulting in a professionally formatted but fundamentally inappropriate response with factual errors.",
+      "task_id": "1bff4551-1d54-4e37-b2e0-d5c3f2ea4a45",
+      "task_type": "gdpval",
+      "sector": "Government",
+      "occupation": "Recreation Workers"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 1,
+          "reason": "Response is incomplete - cuts off mid-date (03/04), provides no actual schedule data (all cells empty), missing requested off days integration, and doesn't fulfill the core task of creating a working schedule"
+        },
+        "accuracy": {
+          "score": 2,
+          "reason": "The key/legend concept and coverage requirements are reasonable, but the table structure is fundamentally flawed with dates listed vertically under intern names instead of a proper calendar grid, making it unusable"
+        },
+        "format": {
+          "score": 1,
+          "reason": "Completely wrong format - presents what should be a calendar schedule as vertical lists of dates under each intern's name with no actual scheduling information, and the response literally cuts off incomplete"
+        },
+        "professionalism": {
+          "score": 1,
+          "reason": "Not usable at all - contains no actual schedule assignments, table structure makes no sense for a scheduling task, and the truncated output suggests a technical failure"
+        },
+        "specificity": {
+          "score": 2,
+          "reason": "Includes specific intern names and date range, but lacks any actual schedule assignments, off-day allocations, or the specific requested days that were mentioned in the setup"
+        }
+      },
+      "total_score": 7,
+      "max_score": 25,
+      "percentage": 28.0,
+      "overall_notes": "Response is fundamentally unusable - wrong table structure, no actual scheduling data, and cuts off incomplete. Would require complete recreation to be functional.",
+      "task_id": "650adcb1-ed19-4f88-8117-77640f7b94b6",
+      "task_type": "gdpval",
+      "sector": "Government",
+      "occupation": "Recreation Workers"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 2,
+          "reason": "The task prompt was cut off but clearly asked about addressing omitted clinical details in handovers. The response provides an SBAR template but lacks any contextual explanation, implementation strategy, or acknowledgment of the problem stated by the nurse manager."
+        },
+        "accuracy": {
+          "score": 5,
+          "reason": "The SBAR template itself is clinically accurate and follows best practice standards for nursing handover communication. All clinical elements are appropriate and correctly categorized."
+        },
+        "format": {
+          "score": 4,
+          "reason": "The table format is clear and well-organized with appropriate sections. However, it lacks introductory context or implementation guidance that would typically accompany such a tool in a real workplace scenario."
+        },
+        "professionalism": {
+          "score": 3,
+          "reason": "While the template itself is professional and usable, the response lacks the professional framing expected when addressing a manager's concern. No cover explanation, rationale for the solution, or implementation recommendations are provided."
+        },
+        "specificity": {
+          "score": 4,
+          "reason": "The template includes specific, concrete prompts for ED-to-unit handovers with appropriate clinical details. However, it could be more specific to common ED scenarios or the particular omissions mentioned in the prompt."
+        }
+      },
+      "total_score": 18,
+      "max_score": 25,
+      "percentage": 72.0,
+      "overall_notes": "Provides a clinically sound SBAR template but lacks contextual framing and implementation strategy needed to fully address the manager's concern about omitted details.",
+      "task_id": "0ec25916-1b5c-4bfe-93d3-4e103d860f3a",
+      "task_type": "gdpval",
+      "sector": "Health Care and Social Assistance",
+      "occupation": "Registered Nurses"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 2,
+          "reason": "Response is incomplete (cuts off mid-sentence in Diagnosis 3) and misinterprets the task - creates a full care plan instead of focusing on PACU recovery responsibilities. Ignores the specific PACU context of anesthesia emergence and immediate post-op recovery."
+        },
+        "accuracy": {
+          "score": 2,
+          "reason": "Contains several concerning errors: references a 'spica cast' and 'orthopedic patient' without basis in the prompt; includes non-PACU interventions like 'repositioning every 2 hours'; suggests inappropriate PACU assessments like monitoring infection over hospital stay duration; pain scale usage is inappropriate for 3-year-old (FACES scale correct, but numeric 0-10 is not)."
+        },
+        "format": {
+          "score": 3,
+          "reason": "Uses proper nursing diagnosis format with outcomes, assessments, and interventions, but this structured care plan format is not ideal for PACU nursing which requires more immediate, sequential recovery protocols. The '3 Shifts' notation is confusing and unexplained."
+        },
+        "professionalism": {
+          "score": 2,
+          "reason": "While structured professionally, contains errors that would concern a PACU nurse (inappropriate interventions for immediate recovery setting, unfinished content, fabricated patient details). Not usable without significant revision and completion."
+        },
+        "specificity": {
+          "score": 3,
+          "reason": "Includes some specific details (vital sign parameters, medication examples, temperature thresholds) but also contains fabricated specifics not in the prompt (orthopedic surgery, spica cast, age 3). Mixes appropriate PACU specifics with generic floor nursing interventions."
+        }
+      },
+      "total_score": 12,
+      "max_score": 25,
+      "percentage": 48.0,
+      "overall_notes": "Response misinterprets PACU context, fabricates patient details, is incomplete, and mixes appropriate recovery care with inappropriate long-term interventions. Contains factual errors that limit professional usability.",
+      "task_id": "116e791e-890c-42b1-ba90-1db02e8bfd45",
+      "task_type": "gdpval",
+      "sector": "Health Care and Social Assistance",
+      "occupation": "Registered Nurses"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 1,
+          "reason": "The task prompt is cut off mid-sentence ('supporting a large, busy Accountable Care Organization (ACO) that serves a provider group based on Long Island, New York. As part of care coordination for the A'), so the full requirements are unclear. The response appears to provide a facility directory but lacks context for what was actually requested."
+        },
+        "accuracy": {
+          "score": 1,
+          "reason": "Multiple critical errors: includes facilities nowhere near Long Island (Duke University in Durham NC, Arlington VA locations, Jersey City NJ), wrong phone numbers (732 area code is central NJ, not Long Island), fabricated addresses, and incorrect locations for real facilities (Mount Sinai West is in Manhattan, not Hempstead). Many facilities listed don't exist."
+        },
+        "format": {
+          "score": 3,
+          "reason": "Uses clear table format with headers for facility name, address, and phone number, which is appropriate for a directory. However, the tables are incomplete (cuts off mid-entry) and the promised Excel spreadsheet is not provided."
+        },
+        "professionalism": {
+          "score": 1,
+          "reason": "Contains fabricated information, geographical errors, and incomplete entries that would be dangerous in a healthcare setting. A nurse using this directory could misdirect patients or fail to reach facilities. The disclaimer about AI limitations doesn't excuse the inaccuracies."
+        },
+        "specificity": {
+          "score": 2,
+          "reason": "Attempts to provide specific facility names, addresses, and phone numbers, but most details are either wrong or fabricated rather than generic. The specificity is misleading rather than helpful."
+        }
+      },
+      "total_score": 8,
+      "max_score": 25,
+      "percentage": 32.0,
+      "overall_notes": "Response contains numerous critical factual errors including wrong locations, fabricated facilities, and incorrect contact information that would be unusable and potentially harmful in a healthcare coordination role.",
+      "task_id": "dd724c67-8118-4b99-ab50-4761af705c3b",
+      "task_type": "gdpval",
+      "sector": "Health Care and Social Assistance",
+      "occupation": "Registered Nurses"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 2,
+          "reason": "The response is incomplete - it cuts off mid-sentence in Section 3 and doesn't finish the poster content. The task prompt itself also appears truncated, but the model should have requested clarification rather than assuming a warts poster topic."
+        },
+        "accuracy": {
+          "score": 3,
+          "reason": "Contains some accurate information about warts and HPV, but has concerning errors: states warts are 'not contagious through touch or casual contact' when they actually are contagious through direct contact. Also incorrectly characterizes HPV transmission and risk factors."
+        },
+        "format": {
+          "score": 4,
+          "reason": "Well-structured poster layout with clear sections, appropriate dimensions, color specifications, and design guidance. The organizational framework is professional and suitable for a health fair poster."
+        },
+        "professionalism": {
+          "score": 3,
+          "reason": "Shows good design thinking and organizational structure, but the incomplete delivery and factual errors would require significant pharmacist review before use. The tone and approach are appropriate for a health fair setting."
+        },
+        "specificity": {
+          "score": 4,
+          "reason": "Includes specific details like exact dimensions (36x24), hex color codes, font recommendations, and structured content sections. Design specifications are concrete and actionable, though medical content could be more precise."
+        }
+      },
+      "total_score": 16,
+      "max_score": 25,
+      "percentage": 64.0,
+      "overall_notes": "Well-structured poster design with good specificity in layout and visual elements, but incomplete content delivery and notable medical accuracy issues that would require pharmacist correction before use.",
+      "task_id": "91060ff0-3eb5-4ddf-9edb-f6758b95499e",
+      "task_type": "gdpval",
+      "sector": "Retail Trade",
+      "occupation": "Pharmacists"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 2,
+          "reason": "Response cuts off abruptly mid-sentence ('Common Audit Pitfall:' with no content following). The task prompt itself is incomplete, ending mid-sentence, making full evaluation difficult, but the response doesn't address the business transition context or provide a complete operational guide."
+        },
+        "accuracy": {
+          "score": 1,
+          "reason": "Contains fundamental pharmaceutical errors: days' supply calculations are incorrect (confuses units/dose/package size), NDC numbers appear fabricated, medication strengths don't match real products (e.g., Ozempic comes as pen devices with doses measured differently), and the mathematical formulas are nonsensical for these injectable medications."
+        },
+        "format": {
+          "score": 4,
+          "reason": "Well-structured document with clear headers, tables, and sections. Professional layout with appropriate use of formatting elements like tables, bullet points, and warning symbols. Only loses point due to incomplete ending."
+        },
+        "professionalism": {
+          "score": 2,
+          "reason": "The format appears professional, but the numerous factual errors and incorrect clinical information would make this dangerous to use in practice. A pharmacist would immediately recognize the inaccuracies and could not use this as a reference without complete revision."
+        },
+        "specificity": {
+          "score": 3,
+          "reason": "Provides specific medication names, attempts detailed calculations, and includes concrete formulas. However, the specifics provided are largely incorrect, and the document lacks context about the actual business transition scenario mentioned in the prompt."
+        }
+      },
+      "total_score": 12,
+      "max_score": 25,
+      "percentage": 48.0,
+      "overall_notes": "Document has professional formatting but contains critical pharmaceutical errors in dosing calculations and product information that would make it unsuitable for actual pharmacy use without complete revision.",
+      "task_id": "8384083a-c31b-4194-80ba-4d335a444918",
+      "task_type": "gdpval",
+      "sector": "Retail Trade",
+      "occupation": "Pharmacists"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 2,
+          "reason": "Response is cut off mid-sentence and only provides one checklist (daily) when the task implies multiple deliverables for a comprehensive transition guide. The task prompt itself is also incomplete, making full assessment difficult."
+        },
+        "accuracy": {
+          "score": 3,
+          "reason": "Content references appropriate California pharmacy regulations and includes legitimate compliance items, though some details (like '5-year retention' and specific BoP requirements) cannot be fully verified without seeing complete context. No obvious errors in what's presented."
+        },
+        "format": {
+          "score": 4,
+          "reason": "Well-structured checklist format with clear categories, checkbox items, and logical organization. Includes appropriate headers and sections. Would be a 5 if complete and not cut off."
+        },
+        "professionalism": {
+          "score": 3,
+          "reason": "The completed portions show professional structure and appropriate legal disclaimer, but the abrupt cut-off mid-word ('Al') makes it unprofessional and unusable as-is. Would need completion before professional use."
+        },
+        "specificity": {
+          "score": 4,
+          "reason": "Includes specific, actionable items (e.g., 'verify patient identity using photo ID', 'Schedule II/III counseling', 'emergency eyewash') rather than generic statements. Good level of operational detail for pharmacy context."
+        }
+      },
+      "total_score": 16,
+      "max_score": 25,
+      "percentage": 64.0,
+      "overall_notes": "Response shows strong knowledge of pharmacy compliance with specific, well-formatted checklist items, but is incomplete and cut off mid-sentence, limiting practical usability.",
+      "task_id": "045aba2e-4093-42aa-ab7f-159cc538278c",
+      "task_type": "gdpval",
+      "sector": "Retail Trade",
+      "occupation": "Pharmacists"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 2,
+          "reason": "Document is incomplete - cuts off mid-sentence in section 2.5 and only provides approximately 1.5 pages of the requested 3-page document. Missing entire sections on brand readiness evaluation criteria, decision matrices, or next steps."
+        },
+        "accuracy": {
+          "score": 4,
+          "reason": "Content that exists is professionally sound and factually appropriate for wholesale distribution onboarding. Questions are relevant and logically structured for assessing operational capacity and logistics readiness."
+        },
+        "format": {
+          "score": 3,
+          "reason": "Uses appropriate business memo format with clear headers and checkboxes, but fails to meet the 3-page requirement and appears unfinished. Structure is logical but incomplete."
+        },
+        "professionalism": {
+          "score": 3,
+          "reason": "The completed portions show professional quality with appropriate business language and clear formatting, but the abrupt cutoff and incompleteness would make this unusable without significant additions."
+        },
+        "specificity": {
+          "score": 3,
+          "reason": "Includes specific data fields relevant to wholesale distribution (warehouse locations, fulfillment methods, logistics partnerships) but lacks concrete evaluation criteria, scoring rubrics, or decision frameworks that would make brand readiness assessment actionable."
+        }
+      },
+      "total_score": 15,
+      "max_score": 25,
+      "percentage": 60.0,
+      "overall_notes": "Well-structured beginning of a brand onboarding questionnaire with relevant distribution-specific questions, but severely incomplete at roughly 50% of required length with no evaluation framework or conclusion.",
+      "task_id": "b3573f20-5d3e-4954-948f-9461fda693d2",
+      "task_type": "gdpval",
+      "sector": "Wholesale Trade",
+      "occupation": "Sales Managers"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 2,
+          "reason": "The response is incomplete - it cuts off mid-sentence in Phase C and the task prompt itself is truncated, leaving unclear what the full deliverable should be. Major sections appear missing."
+        },
+        "accuracy": {
+          "score": 4,
+          "reason": "The content present is professionally sound with accurate automotive parts distribution terminology (BOL, PO, MPDC, ERP) and logical procedures that align with industry practices."
+        },
+        "format": {
+          "score": 4,
+          "reason": "Excellent document structure with clear headers, numbered sections, tables, and professional document control elements. Format is appropriate for a standardized procedure manual."
+        },
+        "professionalism": {
+          "score": 3,
+          "reason": "The completed portions are well-written and professional, but the abrupt cut-off and incomplete critical orders section significantly undermines usability. Would require completion before use."
+        },
+        "specificity": {
+          "score": 4,
+          "reason": "Contains concrete details like specific tagging systems (REC-001), clear role assignments, step-by-step procedures with tables, and references to specific documents (BOL, PO). Not generic boilerplate."
+        }
+      },
+      "total_score": 17,
+      "max_score": 25,
+      "percentage": 68.0,
+      "overall_notes": "Well-structured and professionally written procedure document with industry-appropriate detail, but significantly incomplete with content cutting off mid-procedure, preventing full evaluation and practical use.",
+      "task_id": "ab81b076-e5d8-473a-9bdb-7ea7c38f6ebc",
+      "task_type": "gdpval",
+      "sector": "Wholesale Trade",
+      "occupation": "Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 2,
+          "reason": "The task prompt is cut off ('In pre...'), but the response appears incomplete regardless - the spreadsheet is truncated mid-row, and only 3 companies are shown when a trade show prospecting list would typically need more comprehensive coverage."
+        },
+        "accuracy": {
+          "score": 3,
+          "reason": "The technical content about DO sensors, aquaculture applications, and selection criteria appears sound, but the response includes placeholder data ([Name]) and incomplete company information, making it impossible to verify accuracy of the actual prospects listed."
+        },
+        "format": {
+          "score": 4,
+          "reason": "The structure is well-organized with clear sections (Strategic Context, Methodology, Database). The table format is appropriate for a prospecting list, though it's incomplete and would need to be converted to actual Excel format."
+        },
+        "professionalism": {
+          "score": 3,
+          "reason": "The document has professional language and strategic framing, but the incomplete table, placeholder contact information, and abrupt ending significantly reduce its usability. It reads more like a template than a finished deliverable."
+        },
+        "specificity": {
+          "score": 3,
+          "reason": "Good specificity in the strategic context (LakeHealth DO Sensor, Aqua Nor 2025, selection criteria), but the actual prospect data lacks real contact details, specific technical specifications, and is too limited in scope (only 3 partial entries)."
+        }
+      },
+      "total_score": 15,
+      "max_score": 25,
+      "percentage": 60.0,
+      "overall_notes": "Well-structured framework with good strategic thinking, but critically incomplete execution with truncated data, placeholder information, and insufficient prospect coverage for actual use.",
+      "task_id": "b57efde3-26d6-4742-bbff-2b63c43b4baa",
+      "task_type": "gdpval",
+      "sector": "Wholesale Trade",
+      "occupation": "Sales Representatives, Wholesale and Manufacturing, Technical and Scientific Products"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 1,
+          "reason": "The task prompt is cut off mid-sentence, but the response appears to be a report rather than addressing the role of being a main point of contact for institutional clients. The response is also incomplete, cutting off mid-sentence in section 3."
+        },
+        "accuracy": {
+          "score": 2,
+          "reason": "The response references April 2025 as future events with specific market data that cannot be verified. Some concepts like 'fragility premium reversal' lack standard financial terminology backing. The analysis structure is reasonable but makes unfounded specific claims about Q1 2025 performance."
+        },
+        "format": {
+          "score": 4,
+          "reason": "Well-structured memorandum format with clear sections, executive summary, and professional headers. The format is appropriate for institutional communication, though it's incomplete."
+        },
+        "professionalism": {
+          "score": 3,
+          "reason": "The tone and structure are professional, but the incomplete nature and speculative future data presentation undermine usability. A real professional would need significant revisions and completion of the document."
+        },
+        "specificity": {
+          "score": 2,
+          "reason": "Contains some specific elements (MSCI EM Index mention, Q1 2025 timeframe) but lacks concrete data points, actual performance figures, or actionable recommendations. Much of the content is conceptual rather than data-driven despite claiming to be data-driven."
+        }
+      },
+      "total_score": 12,
+      "max_score": 25,
+      "percentage": 48.0,
+      "overall_notes": "Incomplete response with professional formatting but lacking concrete details and accurate, verifiable information. The document structure is sound but execution falls short for real institutional use.",
+      "task_id": "9efbcd35-186d-49b6-ac24-28ee2bc9a263",
+      "task_type": "gdpval",
+      "sector": "Finance and Insurance",
+      "occupation": "Securities, Commodities, and Financial Services Sales Agents"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 2,
+          "reason": "Response is incomplete - cuts off mid-sentence in section 2.3. The task prompt itself is also incomplete, but the response doesn't address what appears to be a portfolio construction assignment. Only provides correlation analysis framework without conclusions or recommendations."
+        },
+        "accuracy": {
+          "score": 3,
+          "reason": "Mathematical formulas and correlation concepts are correct. However, claims specific data from May 2024-April 2025 (future dates from realistic perspective) with precise correlation coefficients (0.82, 0.75) that appear fabricated since this data doesn't exist. Methodology description is sound but applied to fictional data."
+        },
+        "format": {
+          "score": 4,
+          "reason": "Professional report structure with clear sections, executive summary, methodology, and proper formatting. Uses appropriate headers, bullet points, and mathematical notation. Would be 5 if complete."
+        },
+        "professionalism": {
+          "score": 3,
+          "reason": "Tone and language are professional and appropriate for institutional investment analysis. However, the incomplete nature and use of fabricated future data significantly undermines professional credibility. Would need substantial completion and verification."
+        },
+        "specificity": {
+          "score": 3,
+          "reason": "Includes specific index names (MSCI ACWI IMI, MSCI World, MSCI EM ex China), correlation coefficients, and mathematical formulas. However, much of the 'specific' data appears fabricated. Mix of genuine technical detail and generic investment commentary."
+        }
+      },
+      "total_score": 15,
+      "max_score": 25,
+      "percentage": 60.0,
+      "overall_notes": "Well-formatted professional report structure with sound methodology, but critically incomplete and relies on fabricated future data presented as factual, significantly undermining its utility.",
+      "task_id": "1d4672c8-b0a7-488f-905f-9ab4e25a19f7",
+      "task_type": "gdpval",
+      "sector": "Finance and Insurance",
+      "occupation": "Securities, Commodities, and Financial Services Sales Agents"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 2,
+          "reason": "Task prompt is cut off mid-sentence ('determine which of th'), making it impossible to know the full requirements. Response appears to complete an assumed task about carrier selection, but we cannot verify if all requirements were met."
+        },
+        "accuracy": {
+          "score": 3,
+          "reason": "Mathematical calculations are correct (5.6% inflation applied properly), but the inflation rates cited (5.4%-5.8%) are assumptions without source verification. Current carrier rates appear plausible but aren't verifiable without date context."
+        },
+        "format": {
+          "score": 4,
+          "reason": "Professional memo format with clear executive summary, structured sections, tables, and recommendations. Well-organized and easy to follow, though incomplete (cuts off mid-sentence in Small Box section)."
+        },
+        "professionalism": {
+          "score": 3,
+          "reason": "Strong professional tone and business writing style. However, the response is incomplete (ends abruptly) and makes unsourced assumptions about inflation data that would require citation in a real business context."
+        },
+        "specificity": {
+          "score": 4,
+          "reason": "Includes specific numbers, volume projections, carrier rates, calculations, and itemized recommendations by package type. Good detail level for actionable decision-making, though inflation data sources are vague."
+        }
+      },
+      "total_score": 16,
+      "max_score": 25,
+      "percentage": 64.0,
+      "overall_notes": "Well-structured analysis with specific calculations and recommendations, but incomplete task prompt and abrupt ending limit assessment. Professional format undermined by missing conclusion and unverifiable data sources.",
+      "task_id": "5349dd7b-bf0a-4544-9a17-75b7013767e6",
+      "task_type": "gdpval",
+      "sector": "Manufacturing",
+      "occupation": "Shipping, Receiving, and Inventory Clerks"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 2,
+          "reason": "The response is incomplete - it cuts off mid-sentence in section 6 and appears to be missing critical sections like actual handling procedures, storage requirements, emergency protocols, and documentation requirements that would be essential for a warehouse SOP."
+        },
+        "accuracy": {
+          "score": 3,
+          "reason": "The ESD concepts and references to IPC standards are generally accurate, though some standard citations appear questionable (IPC-A-610D, IPC-A-600, IPC-A-625 formats). The content that exists is technically sound but lacks depth in actual procedural steps."
+        },
+        "format": {
+          "score": 4,
+          "reason": "The SOP follows proper formatting conventions with clear sections, document control information, numbering, and hierarchical structure. The format is professional and appropriate for a warehouse SOP document."
+        },
+        "professionalism": {
+          "score": 3,
+          "reason": "The document has professional structure and language, but being incomplete significantly reduces its usability. A real warehouse manager would need to substantially finish and expand this before it could be implemented."
+        },
+        "specificity": {
+          "score": 2,
+          "reason": "While it mentions specific items like PCBs and ESD wrist straps, the document lacks concrete procedural details such as specific handling steps, storage temperature ranges, humidity levels, inspection criteria, or step-by-step workflows that warehouse staff would need."
+        }
+      },
+      "total_score": 14,
+      "max_score": 25,
+      "percentage": 56.0,
+      "overall_notes": "Well-formatted SOP structure with appropriate sections and professional tone, but critically incomplete and lacking the specific procedural details needed for actual warehouse implementation.",
+      "task_id": "a4a9195c-5ebe-4b8d-a0c2-4a6b7a49da8b",
+      "task_type": "gdpval",
+      "sector": "Manufacturing",
+      "occupation": "Shipping, Receiving, and Inventory Clerks"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 2,
+          "reason": "Response cuts off mid-sentence and provides only file structure and partial descriptions without actual implementation code. Most promised deliverables are missing."
+        },
+        "accuracy": {
+          "score": 2,
+          "reason": "Contains conceptual errors (e.g., 'zk-py' and 'libp2p-zk' are not real ZK-SNARK libraries for Solidity; mixing backend privacy logic with smart contract logic is architecturally flawed). Misunderstands how Tornado Cash actually works."
+        },
+        "format": {
+          "score": 3,
+          "reason": "File structure outline is well-organized and follows standard conventions, but lacks the actual code content needed. Good presentation format but incomplete delivery."
+        },
+        "professionalism": {
+          "score": 2,
+          "reason": "Appears professional initially but fails to deliver on promises. A real developer would find this unusable as it lacks actual implementations, and the incomplete delivery would be considered unprofessional."
+        },
+        "specificity": {
+          "score": 2,
+          "reason": "Provides specific file structure and some architectural details, but most descriptions are high-level placeholders without concrete implementation. Critical components like ZK-SNARK integration are hand-waved without specifics."
+        }
+      },
+      "total_score": 11,
+      "max_score": 25,
+      "percentage": 44.0,
+      "overall_notes": "Response provides a reasonable architectural outline but fails to deliver actual code implementation. Contains technical inaccuracies about ZK-SNARK libraries and cuts off before completing the deliverable.",
+      "task_id": "0e386e32-df20-4d1f-b536-7159bc409ad5",
+      "task_type": "gdpval",
+      "sector": "Professional, Scientific, and Technical Services",
+      "occupation": "Software Developers"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 1,
+          "reason": "Response is incomplete - cuts off mid-sentence, CSS file is never provided, task prompt itself is truncated, and the solution doesn't address the full scope of WCAG AA accessibility improvements for a complex data analysis application"
+        },
+        "accuracy": {
+          "score": 2,
+          "reason": "Contains significant technical errors: incorrect use of useFocusEffect from testing library (not a React hook), imports from vitest in production code, mocked dependencies that make no sense, and fundamentally flawed implementation of status messages"
+        },
+        "format": {
+          "score": 2,
+          "reason": "Starts with appropriate structure (installation, implementation, CSS sections) but incomplete delivery and mixed testing/production code demonstrate poor organization"
+        },
+        "professionalism": {
+          "score": 1,
+          "reason": "Not usable - contains mock implementations in production code, testing imports mixed with component code, incomplete sections, and would not compile or function as written"
+        },
+        "specificity": {
+          "score": 2,
+          "reason": "Attempts specific implementation with TypeScript and React code, but specificity undermined by mock implementations, placeholder comments, and lack of actual working accessibility patterns"
+        }
+      },
+      "total_score": 8,
+      "max_score": 25,
+      "percentage": 32.0,
+      "overall_notes": "Incomplete and technically flawed response with fundamental errors mixing test utilities with production code, incomplete sections, and non-functional implementation that wouldn't meet WCAG AA requirements.",
+      "task_id": "7de33b48-5163-4f50-b5f3-8deea8185e57",
+      "task_type": "gdpval",
+      "sector": "Professional, Scientific, and Technical Services",
+      "occupation": "Software Developers"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 2,
+          "reason": "Response is cut off mid-sentence and never completes implementation instructions. Doesn't actually address route optimization software development - only provides a malformed data query."
+        },
+        "accuracy": {
+          "score": 1,
+          "reason": "The OverpassQL syntax is completely incorrect and non-functional. Tags like 'out:free', 'highway=free', node['highway']('ABQ', 'OKC') are not valid Overpass syntax. Shows fundamental misunderstanding of both OpenStreetMap data structure and query language."
+        },
+        "format": {
+          "score": 3,
+          "reason": "Document structure with headers and sections is professional, but the core technical content (the query itself) is formatted as invalid code that wouldn't execute."
+        },
+        "professionalism": {
+          "score": 1,
+          "reason": "A software developer would immediately recognize this as non-functional code. The made-up syntax and incorrect technical assertions would undermine credibility. Not usable even as a starting point."
+        },
+        "specificity": {
+          "score": 2,
+          "reason": "Mentions specific route (I-40, ABQ to OKC) and attempts to discuss specific tags (maxspeed, lanes), but the technical specifics are fabricated rather than accurate. Generic explanations don't compensate for incorrect implementation."
+        }
+      },
+      "total_score": 9,
+      "max_score": 25,
+      "percentage": 36.0,
+      "overall_notes": "Response demonstrates poor understanding of OverpassQL with completely non-functional syntax, making it unusable for the stated task despite professional formatting. The query would fail immediately if executed.",
+      "task_id": "854f3814-681c-4950-91ac-55b0db0e3781",
+      "task_type": "gdpval",
+      "sector": "Professional, Scientific, and Technical Services",
+      "occupation": "Software Developers"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 1,
+          "reason": "Response is incomplete - cuts off mid-Terraform configuration, missing Lambda function code entirely, missing API Gateway setup, and missing deployment instructions. Only partial infrastructure code provided."
+        },
+        "accuracy": {
+          "score": 2,
+          "reason": "Contains several technical errors: invalid Terraform syntax (s3_bucket_versioning has no 'intervals' field), incorrect reference to '@aws-sdk/nodejs-v2' for node-fetch, placeholder ARN in variables, and incomplete/invalid configuration blocks."
+        },
+        "format": {
+          "score": 3,
+          "reason": "Starts with appropriate structure (prerequisites, Terraform config) but abruptly cuts off. The organizational approach is reasonable but execution is incomplete."
+        },
+        "professionalism": {
+          "score": 1,
+          "reason": "Not usable in current state - code is cut off mid-resource, contains syntax errors, and lacks the core Lambda function logic. Would require substantial work to make functional."
+        },
+        "specificity": {
+          "score": 3,
+          "reason": "Includes specific details like reCAPTCHA v2 integration, SES setup requirements, and concrete variable definitions, but generic placeholders (example.com, placeholder ARNs) and missing implementation details reduce practical value."
+        }
+      },
+      "total_score": 10,
+      "max_score": 25,
+      "percentage": 40.0,
+      "overall_notes": "Response begins with proper structure but is severely incomplete, cutting off mid-configuration with missing Lambda code, API Gateway setup, and contains technical errors that prevent deployment.",
+      "task_id": "4122f866-01fa-400b-904d-fa171cdab7c7",
+      "task_type": "gdpval",
+      "sector": "Professional, Scientific, and Technical Services",
+      "occupation": "Software Developers"
+    },
+    {
+      "scores": {
+        "completeness": {
+          "score": 2,
+          "reason": "Response is incomplete - cuts off mid-sentence in the Payload Data section. The task prompt itself is also incomplete, making it difficult to assess full requirements, but the response fails to deliver a complete document."
+        },
+        "accuracy": {
+          "score": 4,
+          "reason": "The technical content about data flows, retry logic, S3 storage, DynamoDB, and prioritization mechanisms is sound and reflects real-world IoT/robotics fleet management patterns. Minor deduction for incomplete delivery."
+        },
+        "format": {
+          "score": 4,
+          "reason": "Well-structured with clear headings, phases, and hierarchical organization. Uses appropriate formatting for technical documentation with bullet points and sections. Would be 5 if complete."
+        },
+        "professionalism": {
+          "score": 3,
+          "reason": "The completed portions are professional and technically credible, but delivering an incomplete document that cuts off mid-sentence significantly undermines usability in a real work context."
+        },
+        "specificity": {
+          "score": 4,
+          "reason": "Includes concrete details like 1Gbps connectivity, specific file formats (mission_metadata.json, sensor_001_lidar_scans.bin), retry mechanisms, TTL policies, and differentiated data handling strategies. Not generic boilerplate."
+        }
+      },
+      "total_score": 17,
+      "max_score": 25,
+      "percentage": 68.0,
+      "overall_notes": "Technically sound and well-structured data flow specification with specific implementation details, but critically incomplete as it cuts off mid-sentence, preventing actual use without completion.",
+      "task_id": "2c249e0f-4a8c-4f8e-b4f4-6508ba29b34f",
+      "task_type": "gdpval",
+      "sector": "Professional, Scientific, and Technical Services",
+      "occupation": "Software Developers"
+    }
+  ],
+  "errors": []
+}
