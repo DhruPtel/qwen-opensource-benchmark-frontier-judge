@@ -46,7 +46,13 @@ Pre-computed results for all three models:
 
 ## Quick Start
 
-### Prerequisites
+### Clone the repo
+```bash
+git clone https://github.com/DhruPtel/qwen-opensource-benchmark-frontier-judge.git
+cd qwen-opensource-benchmark-frontier-judge
+```
+
+### Install dependencies
 ```bash
 pip install transformers torch accelerate bitsandbytes datasets anthropic
 ```
@@ -71,7 +77,7 @@ python auto_grade.py gdpval_results/gdpval_results_TIMESTAMP.json --type gdpval
 ### Change models
 ```bash
 # Just swap the MODEL_ID in the scripts
-sed -i 's|Qwen/Qwen2.5-3B-Instruct|Qwen/Qwen3.5-2B|g' run_benchmarks.py run_gdpval.py
+sed -i 's|Qwen/Qwen2.5-3B-Instruct|YOUR/MODEL-ID|g' run_benchmarks.py run_gdpval.py
 ```
 
 ## Key Findings
